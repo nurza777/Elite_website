@@ -1,6 +1,6 @@
 /* ============================================================
    PUBLISHED CONTENT — published from admin.html
-   31.08.2026, 16:18:21
+   15.12.2026, 13:51:27
    ============================================================ */
 window.EA_CONTENT_PUBLISHED = {
   "unis": [
@@ -461,14 +461,17 @@ window.EA_CONTENT_PUBLISHED = {
       "short": "Roosevelt",
       "loc": "Чикаго",
       "country": "США",
-      "qs": 390,
-      "price": 18700,
+      "price": 24197,
       "type": "Частный",
       "field": "Бизнес",
-      "levels": "Бакалавр · Магистр",
+      "levels": "Бакалавр · Магистр · Докторантура",
       "elite": true,
       "meritBased": true,
-      "needBased": true,
+      "intake": "Осень / Весна / Лето",
+      "engTests": "IELTS 6.5 · TOEFL 4.5 (новая шкала) · Duolingo 125 (с курсом англ.: от IELTS 5.0 / Duolingo 85)",
+      "exams": "без экзаменов (SAT/ACT не обязательны)",
+      "gpaMin": "2.0",
+      "qs": null,
       "flag": "🇺🇸"
     },
     {
@@ -520,13 +523,18 @@ window.EA_CONTENT_PUBLISHED = {
       "short": "Westcliff",
       "loc": "Ирвайн",
       "country": "США",
-      "qs": 501,
-      "price": 12000,
+      "price": 19128,
+      "discount": 10000,
       "type": "Частный",
       "field": "Бизнес",
-      "levels": "Бакалавр · Магистр",
+      "levels": "Бакалавр · Магистр · Докторантура",
       "elite": true,
       "meritBased": true,
+      "intake": "6 стартов в год: авг, окт, янв, мар, май, июн",
+      "engTests": "IELTS 5.5 · TOEFL 60 · Duolingo 95",
+      "exams": "без экзаменов",
+      "gpaMin": "2.0",
+      "qs": null,
       "flag": "🇺🇸"
     },
     {
@@ -575,12 +583,16 @@ window.EA_CONTENT_PUBLISHED = {
       "short": "Rowan",
       "loc": "Глассборо",
       "country": "США",
-      "qs": 701,
-      "price": 14000,
+      "price": 29664,
+      "discount": 19000,
       "type": "Государственный",
       "field": "Инженерия",
-      "levels": "Бакалавр · Магистр",
+      "levels": "Бакалавр · Магистр · Докторантура",
       "meritBased": true,
+      "intake": "Осень / Весна",
+      "engTests": "IELTS 6.0 · TOEFL 70 (новая шкала — 4) · Duolingo 110 · PTE 50",
+      "exams": "без экзаменов (SAT не обязателен)",
+      "qs": null,
       "flag": "🇺🇸"
     },
     {
@@ -1743,11 +1755,15 @@ window.EA_CONTENT_PUBLISHED = {
       "short": "LewisU",
       "loc": "Ромеовилл",
       "country": "США",
-      "price": 38000,
+      "price": 41900,
+      "discount": 21000,
       "type": "Частный",
       "field": "Бизнес",
-      "levels": "Бакалавр · Магистр",
+      "levels": "Бакалавр · Магистр · Докторантура",
       "meritBased": true,
+      "intake": "Осень / Весна",
+      "engTests": "IELTS 6.5 · TOEFL 79 · Duolingo 105 · PTE 52",
+      "exams": "без экзаменов (SAT — только для биологии/химии и спортсменов)",
       "qs": null,
       "flag": "🇺🇸"
     },
@@ -3055,6 +3071,7 @@ window.EA_CONTENT_PUBLISHED = {
     "Roosevelt": {
       "about": "Университет в небоскрёбе в самом центре Чикаго, назван в честь Франклина и Элеоноры Рузвельт. Щедрые merit-стипендии для иностранцев; силён в бизнесе и исполнительских искусствах.",
       "founded": 1945,
+      "students": "≈4 300",
       "site": "roosevelt.edu"
     },
     "Bellevue": {
@@ -3076,6 +3093,7 @@ window.EA_CONTENT_PUBLISHED = {
     "Westcliff": {
       "about": "Частный университет в Ирвайне, Калифорния — одном из самых безопасных городов США. Бизнес и IT, гибкие форматы обучения и доступные для Калифорнии цены.",
       "founded": 1993,
+      "students": "≈9 000",
       "site": "westcliff.edu"
     },
     "UB": {
@@ -3098,6 +3116,7 @@ window.EA_CONTENT_PUBLISHED = {
     "Rowan": {
       "about": "Быстрорастущий государственный университет Нью-Джерси, час езды от Филадельфии. Сильная инженерная школа и две медицинские школы — редкость для вуза такого размера.",
       "founded": 1923,
+      "students": "≈25 000",
       "site": "rowan.edu"
     },
     "HarrisU": {
