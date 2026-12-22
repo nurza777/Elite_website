@@ -1,6 +1,6 @@
 /* ============================================================
    PUBLISHED CONTENT — published from admin.html
-   22.12.2026, 16:23:09
+   22.12.2026, 16:59:28
    ============================================================ */
 window.EA_CONTENT_PUBLISHED = {
   "unis": [
@@ -7739,6 +7739,91 @@ window.EA_CONTENT_PUBLISHED = {
       "flag": "🇺🇸"
     },
     {
+      "name": "Cascadia College",
+      "short": "Cascadia",
+      "loc": "Ботелл",
+      "country": "США",
+      "price": 11643,
+      "discount": 3000,
+      "type": "Государственный",
+      "field": "IT",
+      "levels": "Колледж · Бакалавр",
+      "meritBased": true,
+      "intake": "Осень / Зима / Весна / Лето",
+      "engTests": "IELTS 6.0 · TOEFL 70 · Duolingo 95 · PTE 48 (без теста через English Foundations)",
+      "exams": "Без экзаменов",
+      "qs": null,
+      "flag": "🇺🇸"
+    },
+    {
+      "name": "Cascadia College: IT",
+      "short": "Cascadia · ИТ",
+      "loc": "Ботелл",
+      "country": "США",
+      "price": 11643,
+      "discount": 3000,
+      "type": "Государственный",
+      "field": "IT",
+      "levels": "Колледж · Бакалавр",
+      "meritBased": true,
+      "intake": "Осень / Зима / Весна / Лето",
+      "engTests": "IELTS 6.0 · TOEFL 70 · Duolingo 95 · PTE 48 (без теста через English Foundations)",
+      "exams": "Без экзаменов",
+      "qs": null,
+      "flag": "🇺🇸"
+    },
+    {
+      "name": "Cascadia College: Бизнес",
+      "short": "Cascadia · Бизнес",
+      "loc": "Ботелл",
+      "country": "США",
+      "price": 11643,
+      "discount": 3000,
+      "type": "Государственный",
+      "field": "Бизнес",
+      "levels": "Колледж",
+      "meritBased": true,
+      "intake": "Осень / Зима / Весна / Лето",
+      "engTests": "IELTS 6.0 · TOEFL 70 · Duolingo 95 · PTE 48 (без теста через English Foundations)",
+      "exams": "Без экзаменов",
+      "qs": null,
+      "flag": "🇺🇸"
+    },
+    {
+      "name": "Cascadia College: Инженерия",
+      "short": "Cascadia · Инженерия",
+      "loc": "Ботелл",
+      "country": "США",
+      "price": 11643,
+      "discount": 3000,
+      "type": "Государственный",
+      "field": "Инженерия",
+      "levels": "Колледж",
+      "meritBased": true,
+      "intake": "Осень / Зима / Весна / Лето",
+      "engTests": "IELTS 6.0 · TOEFL 70 · Duolingo 95 · PTE 48 (без теста через English Foundations)",
+      "exams": "Без экзаменов",
+      "qs": null,
+      "flag": "🇺🇸"
+    },
+    {
+      "name": "Cascadia College: Медицина и здравоохранение",
+      "short": "Cascadia · Медицина",
+      "loc": "Ботелл",
+      "country": "США",
+      "price": 11643,
+      "discount": 3000,
+      "type": "Государственный",
+      "field": "Медицина",
+      "levels": "Колледж",
+      "meritBased": true,
+      "intake": "Осень / Зима / Весна / Лето",
+      "engTests": "IELTS 6.0 · TOEFL 70 · Duolingo 95 · PTE 48 (без теста через English Foundations)",
+      "exams": "Без экзаменов",
+      "qs": null,
+      "flag": "🇺🇸"
+    },
+    {
       "name": "Seattle Central College",
       "short": "SCC",
       "loc": "Сиэтл",
@@ -11746,6 +11831,36 @@ window.EA_CONTENT_PUBLISHED = {
       "about": "Стоимость: $13 575 в год\n\nКолледж под Сиэтлом, один из самых дружелюбных к иностранным студентам в США. Отработанная схема перевода в университеты после двух лет учёбы.\n\nСТОИМОСТЬ\nДля иностранцев: обучение $12 330 в год (3 четверти по $4 110), плюс сборы и страховка около $1 250. Полный бюджет с проживанием около $23 500. Прикладной бакалавриат (BAS): $7 545 за четверть.\n\nСТИПЕНДИИ\nОтдельных стипендий для новых иностранцев нет.\n\nПРОГРАММЫ\nПрикладные бакалавриаты (IT. Оберн, рядом Сиэтл.",
       "founded": 1965,
       "site": "greenriver.edu"
+    },
+    "Cascadia": {
+      "about": "Стоимость: $11 643 в год · Скидка: до $3 000 в год\n\nГосударственный колледж в Ботелле, пригороде Сиэтла (штат Вашингтон). Делит один кампус с University of Washington Bothell, поэтому после двух лет многие студенты переводятся в UW. Основан в 2000 году.\n\nСТОИМОСТЬ (2026–27)\nДля иностранцев, программы перевода (Associate) и English Foundations: обучение $11 643 за 9 месяцев (3 четверти по $3 881). Полный бюджет с проживанием, страховкой и книгами около $25 000.\nБакалавриат (BS Computer Science): обучение $21 780 за 9 месяцев (по $7 260 за четверть), полный бюджет около $34 111.\nСбор за подачу заявки: $50.\n\nСТИПЕНДИИ\nGlobal Achievement International Diversity Scholarship: до $3 000 для новых иностранных студентов F-1. Дедлайны: 15 февраля и 15 августа 2027.\nПосле первой четверти можно подать на стипендии Cascadia Foundation (сумма не указана).\n\nТРЕБОВАНИЯ И СТАРТЫ\nАнглийский: IELTS 6.0, TOEFL iBT 70, Duolingo 95, PTE 48. Без сертификата можно начать с English Foundations.\nСтарты: осень (30 сентября 2026), зима (4 января 2027), весна (29 марта 2027), лето (5 июля 2027). Дедлайн для поступающих из-за рубежа на зиму 2027: 27 ноября 2026.\n\nПРОГРАММЫ\nIT: BS Computer Science (бакалавриат), Associate in Computer Science, Application Development, IT Infrastructure Operations.\nБизнес: Associate in Business, Office Supervision and Management.\nИнженерия: AS-T Track 2 (Bioengineering и Chemical, Civil и Mechanical, Computer и Electrical Engineering, физика).\nМедицина и науки: Pre-Nursing, Biology, Science Track 1 (химия, экология, геология).\nДругое: Associate in Arts (общий трек), Emergency Management, Water Resource Management, Sustainability by Design.",
+      "founded": 2000,
+      "students": "≈2 400",
+      "site": "https://www.cascadia.edu"
+    },
+    "Cascadia · ИТ": {
+      "about": "Стоимость: $11 643 в год · Скидка: до $3 000 в год\n\nГосударственный колледж в Ботелле, пригороде Сиэтла (штат Вашингтон). Делит один кампус с University of Washington Bothell, поэтому после двух лет многие студенты переводятся в UW. Основан в 2000 году.\n\nСТОИМОСТЬ (2026–27)\nДля иностранцев, программы перевода (Associate) и English Foundations: обучение $11 643 за 9 месяцев (3 четверти по $3 881). Полный бюджет с проживанием, страховкой и книгами около $25 000.\nБакалавриат (BS Computer Science): обучение $21 780 за 9 месяцев (по $7 260 за четверть), полный бюджет около $34 111.\nСбор за подачу заявки: $50.\n\nСТИПЕНДИИ\nGlobal Achievement International Diversity Scholarship: до $3 000 для новых иностранных студентов F-1. Дедлайны: 15 февраля и 15 августа 2027.\nПосле первой четверти можно подать на стипендии Cascadia Foundation (сумма не указана).\n\nТРЕБОВАНИЯ И СТАРТЫ\nАнглийский: IELTS 6.0, TOEFL iBT 70, Duolingo 95, PTE 48. Без сертификата можно начать с English Foundations.\nСтарты: осень (30 сентября 2026), зима (4 января 2027), весна (29 марта 2027), лето (5 июля 2027). Дедлайн для поступающих из-за рубежа на зиму 2027: 27 ноября 2026.\n\nПРОГРАММЫ\nBachelor of Science in Computer Science (бакалавриат).\nAssociate in Computer Science DTA/MRP (перевод в UW и другие университеты).\nAAS-T Application Development (разработка приложений).\nAAS-T IT Infrastructure Operations (IT-инфраструктура).\nAS-T Track 2: Computer and Electrical Engineering MRP.",
+      "founded": 2000,
+      "students": "≈2 400",
+      "site": "https://www.cascadia.edu"
+    },
+    "Cascadia · Бизнес": {
+      "about": "Стоимость: $11 643 в год · Скидка: до $3 000 в год\n\nГосударственный колледж в Ботелле, пригороде Сиэтла (штат Вашингтон). Делит один кампус с University of Washington Bothell, поэтому после двух лет многие студенты переводятся в UW. Основан в 2000 году.\n\nСТОИМОСТЬ (2026–27)\nДля иностранцев, программы перевода (Associate) и English Foundations: обучение $11 643 за 9 месяцев (3 четверти по $3 881). Полный бюджет с проживанием, страховкой и книгами около $25 000.\nБакалавриат (BS Computer Science): обучение $21 780 за 9 месяцев (по $7 260 за четверть), полный бюджет около $34 111.\nСбор за подачу заявки: $50.\n\nСТИПЕНДИИ\nGlobal Achievement International Diversity Scholarship: до $3 000 для новых иностранных студентов F-1. Дедлайны: 15 февраля и 15 августа 2027.\nПосле первой четверти можно подать на стипендии Cascadia Foundation (сумма не указана).\n\nТРЕБОВАНИЯ И СТАРТЫ\nАнглийский: IELTS 6.0, TOEFL iBT 70, Duolingo 95, PTE 48. Без сертификата можно начать с English Foundations.\nСтарты: осень (30 сентября 2026), зима (4 января 2027), весна (29 марта 2027), лето (5 июля 2027). Дедлайн для поступающих из-за рубежа на зиму 2027: 27 ноября 2026.\n\nПРОГРАММЫ\nAssociate in Business DTA/MRP (перевод на бизнес-факультеты университетов).\nAAS-T Office Supervision and Management (управление офисом).\nAssociate in Arts DTA (общий трек с переводом).",
+      "founded": 2000,
+      "students": "≈2 400",
+      "site": "https://www.cascadia.edu"
+    },
+    "Cascadia · Инженерия": {
+      "about": "Стоимость: $11 643 в год · Скидка: до $3 000 в год\n\nГосударственный колледж в Ботелле, пригороде Сиэтла (штат Вашингтон). Делит один кампус с University of Washington Bothell, поэтому после двух лет многие студенты переводятся в UW. Основан в 2000 году.\n\nСТОИМОСТЬ (2026–27)\nДля иностранцев, программы перевода (Associate) и English Foundations: обучение $11 643 за 9 месяцев (3 четверти по $3 881). Полный бюджет с проживанием, страховкой и книгами около $25 000.\nБакалавриат (BS Computer Science): обучение $21 780 за 9 месяцев (по $7 260 за четверть), полный бюджет около $34 111.\nСбор за подачу заявки: $50.\n\nСТИПЕНДИИ\nGlobal Achievement International Diversity Scholarship: до $3 000 для новых иностранных студентов F-1. Дедлайны: 15 февраля и 15 августа 2027.\nПосле первой четверти можно подать на стипендии Cascadia Foundation (сумма не указана).\n\nТРЕБОВАНИЯ И СТАРТЫ\nАнглийский: IELTS 6.0, TOEFL iBT 70, Duolingo 95, PTE 48. Без сертификата можно начать с English Foundations.\nСтарты: осень (30 сентября 2026), зима (4 января 2027), весна (29 марта 2027), лето (5 июля 2027). Дедлайн для поступающих из-за рубежа на зиму 2027: 27 ноября 2026.\n\nПРОГРАММЫ\nAssociate in Science-Transfer Track 2: Engineering, Physics, Atmospheric Sciences.\nAS-T Track 2: Bioengineering and Chemical Engineering MRP.\nAS-T Track 2: Civil and Mechanical Engineering MRP.\nAS-T Track 2: Computer and Electrical Engineering MRP.",
+      "founded": 2000,
+      "students": "≈2 400",
+      "site": "https://www.cascadia.edu"
+    },
+    "Cascadia · Медицина": {
+      "about": "Стоимость: $11 643 в год · Скидка: до $3 000 в год\n\nГосударственный колледж в Ботелле, пригороде Сиэтла (штат Вашингтон). Делит один кампус с University of Washington Bothell, поэтому после двух лет многие студенты переводятся в UW. Основан в 2000 году.\n\nСТОИМОСТЬ (2026–27)\nДля иностранцев, программы перевода (Associate) и English Foundations: обучение $11 643 за 9 месяцев (3 четверти по $3 881). Полный бюджет с проживанием, страховкой и книгами около $25 000.\nБакалавриат (BS Computer Science): обучение $21 780 за 9 месяцев (по $7 260 за четверть), полный бюджет около $34 111.\nСбор за подачу заявки: $50.\n\nСТИПЕНДИИ\nGlobal Achievement International Diversity Scholarship: до $3 000 для новых иностранных студентов F-1. Дедлайны: 15 февраля и 15 августа 2027.\nПосле первой четверти можно подать на стипендии Cascadia Foundation (сумма не указана).\n\nТРЕБОВАНИЯ И СТАРТЫ\nАнглийский: IELTS 6.0, TOEFL iBT 70, Duolingo 95, PTE 48. Без сертификата можно начать с English Foundations.\nСтарты: осень (30 сентября 2026), зима (4 января 2027), весна (29 марта 2027), лето (5 июля 2027). Дедлайн для поступающих из-за рубежа на зиму 2027: 27 ноября 2026.\n\nПРОГРАММЫ\nAssociate in Pre-Nursing DTA/MRP (подготовка к переводу на сестринское дело, BSN).\nAssociate in Biology DTA/MRP (база для медицины и биологии).\nAssociate in Science-Transfer Track 1: Biology, Chemistry, Environmental Sciences, Geology.",
+      "founded": 2000,
+      "students": "≈2 400",
+      "site": "https://www.cascadia.edu"
     },
     "SCC": {
       "about": "Стоимость: $11 700 в год\n\nКолледж в самом центре Сиэтла на Капитолийском холме. Удобный старт для маршрута 2+2 и программ английского; город — штаб-квартира Amazon, Boeing и Starbucks.\n\nСТОИМОСТЬ (осень 2026 – лето 2027)\nДля иностранцев: обучение около $3 900 за четверть, $11 700 в год (3 четверти). Сборы оплачиваются отдельно. Полный бюджет с проживанием и страховкой около $28 500.\n\nСТИПЕНДИИ\nЕсть стипендии фонда Seattle Colleges Foundation (подача на 2027–28), суммы зависят от конкурса.\n\nПРОГРАММЫ\nAssociate degree с переводом в University of Washington и другие вузы, прикладные бакалавриаты (IT, бизнес), дизайн и медиа. Центр Сиэтла, район Capitol Hill.",
