@@ -1,6 +1,6 @@
 /* ============================================================
    PUBLISHED CONTENT — published from admin.html
-   22.12.2026, 13:49:45
+   22.12.2026, 14:44:33
    ============================================================ */
 window.EA_CONTENT_PUBLISHED = {
   "unis": [
@@ -1621,6 +1621,7 @@ window.EA_CONTENT_PUBLISHED = {
       "field": "Инженерия",
       "levels": "Бакалавр · Магистр · PhD",
       "meritBased": true,
+      "intake": "Осень / Весна",
       "flag": "🇺🇸"
     },
     {
@@ -1643,11 +1644,13 @@ window.EA_CONTENT_PUBLISHED = {
       "short": "RMU",
       "loc": "Питтсбург",
       "country": "США",
-      "price": 39000,
+      "price": 38570,
+      "discount": 28000,
       "type": "Частный",
       "field": "Бизнес",
       "levels": "Бакалавр · Магистр",
       "meritBased": true,
+      "intake": "Осень / Весна",
       "qs": null,
       "flag": "🇺🇸"
     },
@@ -1670,11 +1673,12 @@ window.EA_CONTENT_PUBLISHED = {
       "short": "OCU",
       "loc": "Оклахома-Сити",
       "country": "США",
-      "price": 40000,
+      "price": 35948,
       "type": "Частный",
       "field": "Бизнес",
       "levels": "Бакалавр · Магистр",
       "meritBased": true,
+      "intake": "Осень / Весна",
       "qs": null,
       "flag": "🇺🇸"
     },
@@ -1685,10 +1689,12 @@ window.EA_CONTENT_PUBLISHED = {
       "country": "США",
       "qs": 1001,
       "price": 23000,
+      "discount": 8000,
       "type": "Государственный",
       "field": "Бизнес",
       "levels": "Бакалавр · Магистр · PhD",
       "meritBased": true,
+      "intake": "Осень / Весна",
       "flag": "🇺🇸"
     },
     {
@@ -1696,11 +1702,12 @@ window.EA_CONTENT_PUBLISHED = {
       "short": "UPortland",
       "loc": "Портленд",
       "country": "США",
-      "price": 50000,
+      "price": 60050,
       "type": "Частный",
       "field": "Бизнес",
       "levels": "Бакалавр · Магистр",
       "meritBased": true,
+      "intake": "Осень / Весна",
       "qs": null,
       "flag": "🇺🇸"
     },
@@ -1709,11 +1716,12 @@ window.EA_CONTENT_PUBLISHED = {
       "short": "RuCamden",
       "loc": "Камден",
       "country": "США",
-      "price": 28000,
+      "price": 38013,
       "type": "Государственный",
       "field": "Бизнес",
       "levels": "Бакалавр · Магистр",
       "meritBased": true,
+      "intake": "Осень / Весна",
       "qs": null,
       "flag": "🇺🇸"
     },
@@ -1722,11 +1730,13 @@ window.EA_CONTENT_PUBLISHED = {
       "short": "UtahTech",
       "loc": "Сент-Джордж",
       "country": "США",
-      "price": 18000,
+      "price": 18446,
+      "discount": 5500,
       "type": "Государственный",
       "field": "IT",
       "levels": "Бакалавр · Магистр",
       "meritBased": true,
+      "intake": "Осень / Весна / Лето",
       "qs": null,
       "flag": "🇺🇸"
     },
@@ -1735,11 +1745,12 @@ window.EA_CONTENT_PUBLISHED = {
       "short": "UWEC",
       "loc": "Ого-Клер",
       "country": "США",
-      "price": 19000,
+      "price": 20534,
       "type": "Государственный",
       "field": "Бизнес",
       "levels": "Бакалавр · Магистр",
       "meritBased": true,
+      "intake": "Осень / Весна",
       "qs": null,
       "flag": "🇺🇸"
     },
@@ -1748,11 +1759,12 @@ window.EA_CONTENT_PUBLISHED = {
       "short": "UWGB",
       "loc": "Грин-Бей",
       "country": "США",
-      "price": 18000,
+      "price": 17721,
       "type": "Государственный",
       "field": "Бизнес",
       "levels": "Бакалавр",
       "meritBased": true,
+      "intake": "Осень / Весна",
       "qs": null,
       "flag": "🇺🇸"
     },
@@ -1761,11 +1773,12 @@ window.EA_CONTENT_PUBLISHED = {
       "short": "UWWW",
       "loc": "Уайтуотер",
       "country": "США",
-      "price": 16000,
+      "price": 19085,
       "type": "Государственный",
       "field": "Бизнес",
       "levels": "Бакалавр · Магистр",
       "meritBased": true,
+      "intake": "Осень / Весна",
       "qs": null,
       "flag": "🇺🇸"
     },
@@ -1774,11 +1787,12 @@ window.EA_CONTENT_PUBLISHED = {
       "short": "UWRF",
       "loc": "Ривер-Фолс",
       "country": "США",
-      "price": 16000,
+      "price": 18511,
       "type": "Государственный",
       "field": "Бизнес",
       "levels": "Бакалавр",
       "meritBased": true,
+      "intake": "Осень / Весна",
       "qs": null,
       "flag": "🇺🇸"
     },
@@ -1787,11 +1801,13 @@ window.EA_CONTENT_PUBLISHED = {
       "short": "UWSup",
       "loc": "Супириор",
       "country": "США",
-      "price": 14000,
+      "price": 17953,
+      "discount": 8100,
       "type": "Государственный",
       "field": "Бизнес",
       "levels": "Бакалавр",
       "meritBased": true,
+      "intake": "Осень / Весна",
       "qs": null,
       "flag": "🇺🇸"
     },
@@ -1800,11 +1816,12 @@ window.EA_CONTENT_PUBLISHED = {
       "short": "UWSP",
       "loc": "Стивенс-Пойнт",
       "country": "США",
-      "price": 17000,
+      "price": 18893,
       "type": "Государственный",
       "field": "Бизнес",
       "levels": "Бакалавр · Магистр",
       "meritBased": true,
+      "intake": "Осень / Весна",
       "qs": null,
       "flag": "🇺🇸"
     },
@@ -1813,11 +1830,12 @@ window.EA_CONTENT_PUBLISHED = {
       "short": "UISG",
       "loc": "Спрингфилд",
       "country": "США",
-      "price": 19000,
+      "price": 22995,
       "type": "Государственный",
       "field": "Бизнес",
       "levels": "Бакалавр · Магистр",
       "meritBased": true,
+      "intake": "Осень / Весна",
       "qs": null,
       "flag": "🇺🇸"
     },
@@ -1826,11 +1844,12 @@ window.EA_CONTENT_PUBLISHED = {
       "short": "UAF",
       "loc": "Фэрбанкс",
       "country": "США",
-      "price": 24000,
+      "price": 28020,
       "type": "Государственный",
       "field": "Инженерия",
       "levels": "Бакалавр · Магистр · PhD",
       "meritBased": true,
+      "intake": "Осень / Весна",
       "qs": null,
       "flag": "🇺🇸"
     },
@@ -1839,11 +1858,12 @@ window.EA_CONTENT_PUBLISHED = {
       "short": "Bellarmine",
       "loc": "Луисвилл",
       "country": "США",
-      "price": 43000,
+      "price": 52260,
       "type": "Частный",
       "field": "Бизнес",
       "levels": "Бакалавр · Магистр",
       "meritBased": true,
+      "intake": "Осень / Весна",
       "qs": null,
       "flag": "🇺🇸"
     },
@@ -1852,11 +1872,13 @@ window.EA_CONTENT_PUBLISHED = {
       "short": "CarrollU",
       "loc": "Уокеша",
       "country": "США",
-      "price": 37000,
+      "price": 26800,
+      "discount": 9000,
       "type": "Частный",
       "field": "Бизнес",
       "levels": "Бакалавр · Магистр",
       "meritBased": true,
+      "intake": "Осень / Весна",
       "qs": null,
       "flag": "🇺🇸"
     },
@@ -1865,11 +1887,12 @@ window.EA_CONTENT_PUBLISHED = {
       "short": "DeanC",
       "loc": "Франклин",
       "country": "США",
-      "price": 48000,
+      "price": 49994,
       "type": "Частный",
       "field": "Бизнес",
       "levels": "Бакалавр",
       "meritBased": true,
+      "intake": "Осень / Весна",
       "qs": null,
       "flag": "🇺🇸"
     },
@@ -1878,11 +1901,13 @@ window.EA_CONTENT_PUBLISHED = {
       "short": "Eureka",
       "loc": "Юрика",
       "country": "США",
-      "price": 28000,
+      "price": 30739,
+      "discount": 10000,
       "type": "Частный",
       "field": "Бизнес",
       "levels": "Бакалавр",
       "meritBased": true,
+      "intake": "Осень / Весна",
       "qs": null,
       "flag": "🇺🇸"
     },
@@ -1891,11 +1916,13 @@ window.EA_CONTENT_PUBLISHED = {
       "short": "Felician",
       "loc": "Лоди",
       "country": "США",
-      "price": 38000,
+      "price": 35700,
+      "discount": 20000,
       "type": "Частный",
       "field": "Бизнес",
       "levels": "Бакалавр · Магистр",
       "meritBased": true,
+      "intake": "Осень / Весна",
       "qs": null,
       "flag": "🇺🇸"
     },
@@ -1904,11 +1931,13 @@ window.EA_CONTENT_PUBLISHED = {
       "short": "Hanover",
       "loc": "Хановер",
       "country": "США",
-      "price": 45000,
+      "price": 47987,
+      "discount": 32000,
       "type": "Частный",
       "field": "Бизнес",
       "levels": "Бакалавр",
       "meritBased": true,
+      "intake": "Осень",
       "qs": null,
       "flag": "🇺🇸"
     },
@@ -1917,11 +1946,13 @@ window.EA_CONTENT_PUBLISHED = {
       "short": "Hartwick",
       "loc": "Уонта",
       "country": "США",
-      "price": 49000,
+      "price": 25000,
+      "discount": 10000,
       "type": "Частный",
       "field": "Бизнес",
       "levels": "Бакалавр",
       "meritBased": true,
+      "intake": "Осень / Весна",
       "qs": null,
       "flag": "🇺🇸"
     },
@@ -1930,11 +1961,13 @@ window.EA_CONTENT_PUBLISHED = {
       "short": "Hiram",
       "loc": "Хайрам",
       "country": "США",
-      "price": 47000,
+      "price": 34250,
+      "discount": 18000,
       "type": "Частный",
       "field": "Бизнес",
       "levels": "Бакалавр",
       "meritBased": true,
+      "intake": "Осень / Весна",
       "qs": null,
       "flag": "🇺🇸"
     },
@@ -1943,11 +1976,12 @@ window.EA_CONTENT_PUBLISHED = {
       "short": "HolyCross",
       "loc": "Нотр-Дам",
       "country": "США",
-      "price": 37000,
+      "price": 38970,
       "type": "Частный",
       "field": "Бизнес",
       "levels": "Бакалавр",
       "meritBased": true,
+      "intake": "Осень / Весна",
       "qs": null,
       "flag": "🇺🇸"
     },
@@ -1956,11 +1990,13 @@ window.EA_CONTENT_PUBLISHED = {
       "short": "IllinoisWes",
       "loc": "Блумингтон",
       "country": "США",
-      "price": 55000,
+      "price": 59430,
+      "discount": 38000,
       "type": "Частный",
       "field": "Бизнес",
       "levels": "Бакалавр",
       "meritBased": true,
+      "intake": "Осень",
       "qs": null,
       "flag": "🇺🇸"
     },
@@ -1969,11 +2005,12 @@ window.EA_CONTENT_PUBLISHED = {
       "short": "Lakeland",
       "loc": "Шебойган",
       "country": "США",
-      "price": 34000,
+      "price": 34516,
       "type": "Частный",
       "field": "Бизнес",
       "levels": "Бакалавр · Магистр",
       "meritBased": true,
+      "intake": "Осень / Весна",
       "qs": null,
       "flag": "🇺🇸"
     },
@@ -1999,11 +2036,13 @@ window.EA_CONTENT_PUBLISHED = {
       "short": "McMurry",
       "loc": "Абилин",
       "country": "США",
-      "price": 29000,
+      "price": 34814,
+      "discount": 18000,
       "type": "Частный",
       "field": "Бизнес",
       "levels": "Бакалавр",
       "meritBased": true,
+      "intake": "Осень / Весна",
       "qs": null,
       "flag": "🇺🇸"
     },
@@ -2025,11 +2064,13 @@ window.EA_CONTENT_PUBLISHED = {
       "short": "Moravian",
       "loc": "Вифлеем",
       "country": "США",
-      "price": 48000,
+      "price": 57250,
+      "discount": 25000,
       "type": "Частный",
       "field": "Бизнес",
       "levels": "Бакалавр · Магистр",
       "meritBased": true,
+      "intake": "Осень / Весна",
       "qs": null,
       "flag": "🇺🇸"
     },
@@ -2038,11 +2079,12 @@ window.EA_CONTENT_PUBLISHED = {
       "short": "MtStMary",
       "loc": "Эммитсбург",
       "country": "США",
-      "price": 46000,
+      "price": 51800,
       "type": "Частный",
       "field": "Бизнес",
       "levels": "Бакалавр · Магистр",
       "meritBased": true,
+      "intake": "Осень / Весна",
       "qs": null,
       "flag": "🇺🇸"
     },
@@ -2051,11 +2093,13 @@ window.EA_CONTENT_PUBLISHED = {
       "short": "OhioWes",
       "loc": "Делавер",
       "country": "США",
-      "price": 53000,
+      "price": 57745,
+      "discount": 37000,
       "type": "Частный",
       "field": "Бизнес",
       "levels": "Бакалавр",
       "meritBased": true,
+      "intake": "Осень / Весна",
       "qs": null,
       "flag": "🇺🇸"
     },
@@ -2064,11 +2108,12 @@ window.EA_CONTENT_PUBLISHED = {
       "short": "PalmBeach",
       "loc": "Уэст-Палм-Бич",
       "country": "США",
-      "price": 36000,
+      "price": 43000,
       "type": "Частный",
       "field": "Бизнес",
       "levels": "Бакалавр · Магистр",
       "meritBased": true,
+      "intake": "Осень / Весна",
       "qs": null,
       "flag": "🇺🇸"
     },
@@ -2077,11 +2122,13 @@ window.EA_CONTENT_PUBLISHED = {
       "short": "RandolphC",
       "loc": "Линчберг",
       "country": "США",
-      "price": 45000,
+      "price": 34840,
+      "discount": 19000,
       "type": "Частный",
       "field": "Бизнес",
       "levels": "Бакалавр",
       "meritBased": true,
+      "intake": "Осень / Весна",
       "qs": null,
       "flag": "🇺🇸"
     },
@@ -2090,11 +2137,13 @@ window.EA_CONTENT_PUBLISHED = {
       "short": "SaintMaryMN",
       "loc": "Уинона",
       "country": "США",
-      "price": 42000,
+      "price": 47680,
+      "discount": 30000,
       "type": "Частный",
       "field": "Бизнес",
       "levels": "Бакалавр · Магистр",
       "meritBased": true,
+      "intake": "Осень / Весна",
       "qs": null,
       "flag": "🇺🇸"
     },
@@ -2103,11 +2152,12 @@ window.EA_CONTENT_PUBLISHED = {
       "short": "SalveRegina",
       "loc": "Ньюпорт",
       "country": "США",
-      "price": 45000,
+      "price": 53600,
       "type": "Частный",
       "field": "Бизнес",
       "levels": "Бакалавр · Магистр",
       "meritBased": true,
+      "intake": "Осень / Весна",
       "qs": null,
       "flag": "🇺🇸"
     },
@@ -2116,11 +2166,12 @@ window.EA_CONTENT_PUBLISHED = {
       "short": "Schreiner",
       "loc": "Кервилл",
       "country": "США",
-      "price": 33000,
+      "price": 41650,
       "type": "Частный",
       "field": "Бизнес",
       "levels": "Бакалавр",
       "meritBased": true,
+      "intake": "Осень / Весна",
       "qs": null,
       "flag": "🇺🇸"
     },
@@ -2129,11 +2180,13 @@ window.EA_CONTENT_PUBLISHED = {
       "short": "StBon",
       "loc": "Сент-Бонавентур",
       "country": "США",
-      "price": 43000,
+      "price": 45520,
+      "discount": 26000,
       "type": "Частный",
       "field": "Бизнес",
       "levels": "Бакалавр · Магистр",
       "meritBased": true,
+      "intake": "Осень / Весна",
       "qs": null,
       "flag": "🇺🇸"
     },
@@ -2142,11 +2195,13 @@ window.EA_CONTENT_PUBLISHED = {
       "short": "StCatherine",
       "loc": "Сент-Пол",
       "country": "США",
-      "price": 43000,
+      "price": 53888,
+      "discount": 30000,
       "type": "Частный",
       "field": "Бизнес",
       "levels": "Бакалавр · Магистр",
       "meritBased": true,
+      "intake": "Осень / Весна",
       "qs": null,
       "flag": "🇺🇸"
     },
@@ -2155,11 +2210,12 @@ window.EA_CONTENT_PUBLISHED = {
       "short": "StMaryCA",
       "loc": "Морага",
       "country": "США",
-      "price": 52000,
+      "price": 62052,
       "type": "Частный",
       "field": "Бизнес",
       "levels": "Бакалавр · Магистр",
       "meritBased": true,
+      "intake": "Осень / Весна",
       "qs": null,
       "flag": "🇺🇸"
     },
@@ -2168,11 +2224,12 @@ window.EA_CONTENT_PUBLISHED = {
       "short": "StThomasAQ",
       "loc": "Спаркилл",
       "country": "США",
-      "price": 38000,
+      "price": 42800,
       "type": "Частный",
       "field": "Бизнес",
       "levels": "Бакалавр · Магистр",
       "meritBased": true,
+      "intake": "Осень / Весна",
       "qs": null,
       "flag": "🇺🇸"
     },
@@ -2181,11 +2238,12 @@ window.EA_CONTENT_PUBLISHED = {
       "short": "TrinityCC",
       "loc": "Пэлос-Хайтс",
       "country": "США",
-      "price": 36000,
+      "price": 20580,
       "type": "Частный",
       "field": "Бизнес",
       "levels": "Бакалавр",
       "meritBased": true,
+      "intake": "Осень / Весна",
       "qs": null,
       "flag": "🇺🇸"
     },
@@ -2194,11 +2252,12 @@ window.EA_CONTENT_PUBLISHED = {
       "short": "UCharleston",
       "loc": "Чарлстон",
       "country": "США",
-      "price": 32000,
+      "price": 34490,
       "type": "Частный",
       "field": "Бизнес",
       "levels": "Бакалавр · Магистр",
       "meritBased": true,
+      "intake": "Осень / Весна",
       "qs": null,
       "flag": "🇺🇸"
     },
@@ -2207,11 +2266,12 @@ window.EA_CONTENT_PUBLISHED = {
       "short": "UDubuque",
       "loc": "Дубьюк",
       "country": "США",
-      "price": 36000,
+      "price": 45521,
       "type": "Частный",
       "field": "Бизнес",
       "levels": "Бакалавр · Магистр",
       "meritBased": true,
+      "intake": "Осень / Весна",
       "qs": null,
       "flag": "🇺🇸"
     },
@@ -2220,11 +2280,12 @@ window.EA_CONTENT_PUBLISHED = {
       "short": "UMountUnion",
       "loc": "Альянс",
       "country": "США",
-      "price": 37000,
+      "price": 38800,
       "type": "Частный",
       "field": "Бизнес",
       "levels": "Бакалавр",
       "meritBased": true,
+      "intake": "Осень / Весна",
       "qs": null,
       "flag": "🇺🇸"
     },
@@ -2233,11 +2294,12 @@ window.EA_CONTENT_PUBLISHED = {
       "short": "UNE",
       "loc": "Бидефорд",
       "country": "США",
-      "price": 43000,
+      "price": 48040,
       "type": "Частный",
       "field": "Медицина",
       "levels": "Бакалавр · Магистр",
       "meritBased": true,
+      "intake": "Осень / Весна",
       "qs": null,
       "flag": "🇺🇸"
     },
@@ -2246,11 +2308,12 @@ window.EA_CONTENT_PUBLISHED = {
       "short": "URedlands",
       "loc": "Редлендс",
       "country": "США",
-      "price": 55000,
+      "price": 61932,
       "type": "Частный",
       "field": "Бизнес",
       "levels": "Бакалавр · Магистр",
       "meritBased": true,
+      "intake": "Осень / Весна",
       "qs": null,
       "flag": "🇺🇸"
     },
@@ -2259,24 +2322,27 @@ window.EA_CONTENT_PUBLISHED = {
       "short": "USaintMary",
       "loc": "Ливенуорт",
       "country": "США",
-      "price": 33000,
+      "price": 38240,
       "type": "Частный",
       "field": "Бизнес",
       "levels": "Бакалавр · Магистр",
       "meritBased": true,
+      "intake": "Осень / Весна",
       "qs": null,
       "flag": "🇺🇸"
     },
     {
-      "name": "Virginia Wesleyan University",
+      "name": "Batten University (бывш. Virginia Wesleyan)",
       "short": "VirginiaWes",
       "loc": "Норфолк",
       "country": "США",
-      "price": 39000,
+      "price": 39726,
+      "discount": 24000,
       "type": "Частный",
       "field": "Бизнес",
       "levels": "Бакалавр",
       "meritBased": true,
+      "intake": "Осень / Весна",
       "qs": null,
       "flag": "🇺🇸"
     },
@@ -2285,11 +2351,13 @@ window.EA_CONTENT_PUBLISHED = {
       "short": "WashJeff",
       "loc": "Вашингтон",
       "country": "США",
-      "price": 51000,
+      "price": 29190,
+      "discount": 20000,
       "type": "Частный",
       "field": "Бизнес",
       "levels": "Бакалавр",
       "meritBased": true,
+      "intake": "Осень / Весна",
       "qs": null,
       "flag": "🇺🇸"
     },
@@ -2298,11 +2366,12 @@ window.EA_CONTENT_PUBLISHED = {
       "short": "WesternOR",
       "loc": "Монмут",
       "country": "США",
-      "price": 26000,
+      "price": 26763,
       "type": "Государственный",
       "field": "Бизнес",
       "levels": "Бакалавр · Магистр",
       "meritBased": true,
+      "intake": "Осень / Зима / Весна",
       "qs": null,
       "flag": "🇺🇸"
     },
@@ -2311,11 +2380,13 @@ window.EA_CONTENT_PUBLISHED = {
       "short": "Whittier",
       "loc": "Уиттиер",
       "country": "США",
-      "price": 53000,
+      "price": 51917,
+      "discount": 34000,
       "type": "Частный",
       "field": "Бизнес",
       "levels": "Бакалавр",
       "meritBased": true,
+      "intake": "Осень / Весна",
       "qs": null,
       "flag": "🇺🇸"
     },
@@ -2324,11 +2395,13 @@ window.EA_CONTENT_PUBLISHED = {
       "short": "Widener",
       "loc": "Честер",
       "country": "США",
-      "price": 54000,
+      "price": 60038,
+      "discount": 25000,
       "type": "Частный",
       "field": "Бизнес",
       "levels": "Бакалавр · Магистр",
       "meritBased": true,
+      "intake": "Осень / Весна",
       "qs": null,
       "flag": "🇺🇸"
     },
@@ -2337,11 +2410,12 @@ window.EA_CONTENT_PUBLISHED = {
       "short": "Wilson",
       "loc": "Чемберсбург",
       "country": "США",
-      "price": 32000,
+      "price": 28215,
       "type": "Частный",
       "field": "Бизнес",
       "levels": "Бакалавр · Магистр",
       "meritBased": true,
+      "intake": "Осень / Весна",
       "qs": null,
       "flag": "🇺🇸"
     },
@@ -2363,11 +2437,13 @@ window.EA_CONTENT_PUBLISHED = {
       "short": "BridgewaterC",
       "loc": "Бриджуотер",
       "country": "США",
-      "price": 41000,
+      "price": 18960,
+      "discount": 8000,
       "type": "Частный",
       "field": "Бизнес",
       "levels": "Бакалавр",
       "meritBased": true,
+      "intake": "Осень / Весна",
       "qs": null,
       "flag": "🇺🇸"
     },
@@ -2376,11 +2452,12 @@ window.EA_CONTENT_PUBLISHED = {
       "short": "DakotaWes",
       "loc": "Митчелл",
       "country": "США",
-      "price": 33000,
+      "price": 35120,
       "type": "Частный",
       "field": "Бизнес",
       "levels": "Бакалавр",
       "meritBased": true,
+      "intake": "Осень / Весна",
       "qs": null,
       "flag": "🇺🇸"
     },
@@ -2389,11 +2466,12 @@ window.EA_CONTENT_PUBLISHED = {
       "short": "CentralMeth",
       "loc": "Фэйет",
       "country": "США",
-      "price": 28000,
+      "price": 30320,
       "type": "Частный",
       "field": "Бизнес",
       "levels": "Бакалавр",
       "meritBased": true,
+      "intake": "Осень / Весна",
       "qs": null,
       "flag": "🇺🇸"
     },
@@ -2402,11 +2480,12 @@ window.EA_CONTENT_PUBLISHED = {
       "short": "AuburnMont",
       "loc": "Монтгомери",
       "country": "США",
-      "price": 23000,
+      "price": 28090,
       "type": "Государственный",
       "field": "Бизнес",
       "levels": "Бакалавр · Магистр",
       "meritBased": true,
+      "intake": "Осень / Весна",
       "qs": null,
       "flag": "🇺🇸"
     },
@@ -2415,11 +2494,12 @@ window.EA_CONTENT_PUBLISHED = {
       "short": "Brescia",
       "loc": "Оуэнсборо",
       "country": "США",
-      "price": 27000,
+      "price": 32500,
       "type": "Частный",
       "field": "Бизнес",
       "levels": "Бакалавр · Магистр",
       "meritBased": true,
+      "intake": "Осень / Весна",
       "qs": null,
       "flag": "🇺🇸"
     },
@@ -2428,10 +2508,11 @@ window.EA_CONTENT_PUBLISHED = {
       "short": "DeAnza",
       "loc": "Купертино",
       "country": "США",
-      "price": 9500,
+      "price": 11889,
       "type": "Государственный",
       "field": "IT",
       "levels": "Колледж",
+      "intake": "Осень / Зима / Весна",
       "qs": null,
       "flag": "🇺🇸"
     },
@@ -2440,10 +2521,11 @@ window.EA_CONTENT_PUBLISHED = {
       "short": "GreenRiver",
       "loc": "Оберн",
       "country": "США",
-      "price": 10000,
+      "price": 13575,
       "type": "Государственный",
       "field": "Бизнес",
       "levels": "Колледж",
+      "intake": "Осень / Зима / Весна / Лето",
       "qs": null,
       "flag": "🇺🇸"
     },
@@ -2452,10 +2534,11 @@ window.EA_CONTENT_PUBLISHED = {
       "short": "SCC",
       "loc": "Сиэтл",
       "country": "США",
-      "price": 10500,
+      "price": 11700,
       "type": "Государственный",
       "field": "IT",
       "levels": "Колледж",
+      "intake": "Осень / Зима / Весна / Лето",
       "qs": null,
       "flag": "🇺🇸"
     },
@@ -2464,10 +2547,11 @@ window.EA_CONTENT_PUBLISHED = {
       "short": "SMC",
       "loc": "Санта-Моника",
       "country": "США",
-      "price": 9000,
+      "price": 12728,
       "type": "Государственный",
       "field": "Дизайн",
       "levels": "Колледж",
+      "intake": "Осень / Весна",
       "qs": null,
       "flag": "🇺🇸"
     },
@@ -2476,10 +2560,11 @@ window.EA_CONTENT_PUBLISHED = {
       "short": "LACC",
       "loc": "Лос-Анджелес",
       "country": "США",
-      "price": 9000,
+      "price": 10632,
       "type": "Государственный",
       "field": "Дизайн",
       "levels": "Колледж",
+      "intake": "Осень / Весна",
       "qs": null,
       "flag": "🇺🇸"
     },
@@ -2488,10 +2573,11 @@ window.EA_CONTENT_PUBLISHED = {
       "short": "CCC",
       "loc": "Чикаго",
       "country": "США",
-      "price": 9500,
+      "price": 12912,
       "type": "Государственный",
       "field": "Бизнес",
       "levels": "Колледж",
+      "intake": "Осень / Весна",
       "qs": null,
       "flag": "🇺🇸"
     },
@@ -2500,10 +2586,11 @@ window.EA_CONTENT_PUBLISHED = {
       "short": "LWIT",
       "loc": "Кёркленд",
       "country": "США",
-      "price": 10000,
+      "price": 14062,
       "type": "Государственный",
       "field": "IT",
       "levels": "Колледж",
+      "intake": "Осень / Зима / Весна / Лето",
       "qs": null,
       "flag": "🇺🇸"
     },
@@ -2512,10 +2599,11 @@ window.EA_CONTENT_PUBLISHED = {
       "short": "CCSF",
       "loc": "Сан-Франциско",
       "country": "США",
-      "price": 9000,
+      "price": 10976,
       "type": "Государственный",
       "field": "IT",
       "levels": "Колледж",
+      "intake": "Осень / Весна",
       "qs": null,
       "flag": "🇺🇸"
     },
@@ -2524,10 +2612,11 @@ window.EA_CONTENT_PUBLISHED = {
       "short": "CSI",
       "loc": "Чикаго",
       "country": "США",
-      "price": 8500,
+      "price": 6480,
       "type": "Частный",
       "field": "IT",
       "levels": "Колледж",
+      "intake": "Ежеквартально",
       "qs": null,
       "flag": "🇺🇸"
     },
@@ -2922,6 +3011,73 @@ window.EA_CONTENT_PUBLISHED = {
       "flag": "🇩🇪"
     },
     {
+      "name": "University of Europe for Applied Sciences: IT и технологии",
+      "short": "UE of Europe · ИТ",
+      "loc": "Берлин",
+      "country": "Германия",
+      "price": 14250,
+      "discount": 7100,
+      "type": "Частный",
+      "field": "IT",
+      "levels": "Бакалавр · Магистр · MBA",
+      "meritBased": true,
+      "intake": "Сентябрь / Март",
+      "engTests": "IELTS 5.5 · TOEFL 60 · Duolingo 100",
+      "exams": "Вступительный тест вуза",
+      "qs": null,
+      "flag": "🇩🇪"
+    },
+    {
+      "name": "University of Europe for Applied Sciences: Дизайн и искусство",
+      "short": "UE of Europe · Дизайн",
+      "loc": "Берлин",
+      "country": "Германия",
+      "price": 14250,
+      "discount": 7100,
+      "type": "Частный",
+      "field": "Дизайн",
+      "levels": "Бакалавр · Магистр",
+      "meritBased": true,
+      "intake": "Сентябрь / Март",
+      "engTests": "IELTS 5.5 · TOEFL 60 · Duolingo 100",
+      "exams": "Вступительный тест вуза",
+      "qs": null,
+      "flag": "🇩🇪"
+    },
+    {
+      "name": "University of Europe for Applied Sciences: Психология и здоровье",
+      "short": "UE of Europe · Здоровье",
+      "loc": "Берлин",
+      "country": "Германия",
+      "price": 14250,
+      "discount": 7100,
+      "type": "Частный",
+      "field": "Медицина",
+      "levels": "Бакалавр · Магистр · MBA",
+      "meritBased": true,
+      "intake": "Сентябрь / Март",
+      "engTests": "IELTS 5.5 · TOEFL 60 · Duolingo 100",
+      "exams": "Вступительный тест вуза",
+      "qs": null,
+      "flag": "🇩🇪"
+    },
+    {
+      "name": "University of Europe for Applied Sciences: Инженерия",
+      "short": "UE of Europe · Инженерия",
+      "loc": "Берлин",
+      "country": "Германия",
+      "price": 13430,
+      "discount": 4700,
+      "type": "Частный",
+      "field": "Инженерия",
+      "levels": "Магистр",
+      "meritBased": true,
+      "intake": "Сентябрь / Март",
+      "engTests": "IELTS 6.0 · TOEFL 72 · Duolingo 105",
+      "qs": null,
+      "flag": "🇩🇪"
+    },
+    {
       "name": "Gisma University of Applied Sciences",
       "short": "Gisma",
       "loc": "Берлин",
@@ -2939,6 +3095,23 @@ window.EA_CONTENT_PUBLISHED = {
       "flag": "🇩🇪"
     },
     {
+      "name": "Gisma University of Applied Sciences: IT и инженерия",
+      "short": "Gisma · ИТ",
+      "loc": "Берлин",
+      "country": "Германия",
+      "price": 14800,
+      "discount": 1070,
+      "type": "Частный",
+      "field": "IT",
+      "levels": "Бакалавр · Магистр",
+      "meritBased": true,
+      "intake": "Январь / Апрель / Июль / Октябрь",
+      "engTests": "IELTS 6.0 · TOEFL · PTE · Duolingo",
+      "exams": "Вступительный тест вуза",
+      "qs": null,
+      "flag": "🇩🇪"
+    },
+    {
       "name": "Constructor University",
       "short": "CU",
       "loc": "Бремен",
@@ -2948,6 +3121,57 @@ window.EA_CONTENT_PUBLISHED = {
       "type": "Частный",
       "field": "IT",
       "levels": "Foundation · Бакалавр · Магистр · PhD",
+      "meritBased": true,
+      "intake": "Осень",
+      "engTests": "IELTS 6.5 · TOEFL 90 · Duolingo 110",
+      "exams": "SAT / ACT, если аттестат не даёт прямого допуска в вузы Германии",
+      "qs": null,
+      "flag": "🇩🇪"
+    },
+    {
+      "name": "Constructor University: Бизнес и социальные науки",
+      "short": "CU · Бизнес",
+      "loc": "Бремен",
+      "country": "Германия",
+      "price": 25500,
+      "discount": 11800,
+      "type": "Частный",
+      "field": "Бизнес",
+      "levels": "Бакалавр · Магистр · MBA",
+      "meritBased": true,
+      "intake": "Осень",
+      "engTests": "IELTS 6.5 · TOEFL 90 · Duolingo 110",
+      "exams": "SAT / ACT, если аттестат не даёт прямого допуска в вузы Германии",
+      "qs": null,
+      "flag": "🇩🇪"
+    },
+    {
+      "name": "Constructor University: Инженерия",
+      "short": "CU · Инженерия",
+      "loc": "Бремен",
+      "country": "Германия",
+      "price": 25500,
+      "discount": 11800,
+      "type": "Частный",
+      "field": "Инженерия",
+      "levels": "Бакалавр · Магистр",
+      "meritBased": true,
+      "intake": "Осень",
+      "engTests": "IELTS 6.5 · TOEFL 90 · Duolingo 110",
+      "exams": "SAT / ACT, если аттестат не даёт прямого допуска в вузы Германии",
+      "qs": null,
+      "flag": "🇩🇪"
+    },
+    {
+      "name": "Constructor University: Экономика",
+      "short": "CU · Экономика",
+      "loc": "Бремен",
+      "country": "Германия",
+      "price": 25500,
+      "discount": 11800,
+      "type": "Частный",
+      "field": "Экономика",
+      "levels": "Бакалавр",
       "meritBased": true,
       "intake": "Осень",
       "engTests": "IELTS 6.5 · TOEFL 90 · Duolingo 110",
@@ -3723,7 +3947,7 @@ window.EA_CONTENT_PUBLISHED = {
       "site": "umb.edu"
     },
     "MissouriST": {
-      "about": "Ведущий технический университет Миссури, специализирующийся на STEM. Входит в топ-10 инженерных вузов США по ROI; сильны горная инженерия, ядерная физика и IT.",
+      "about": "Ведущий технический университет Миссури, специализирующийся на STEM. Входит в топ-10 инженерных вузов США по ROI; сильны горная инженерия, ядерная физика и IT.\n\nСТОИМОСТЬ\nЦены на 2026–27 опубликованы в расписании сборов университета (Fee Schedule), для иностранцев действует ставка нерезидента.\n\nСТИПЕНДИИ\nProvost's International Merit Scholarship: $15 000 в год для поступающих осенью 2027, до 8 семестров при GPA от 3.0.\n\nПРОГРАММЫ\nТехнический университет: горное, нефтяное, металлургическое, химическое и гражданское строительство, Computer Science, электротехника, аэрокосмос. Ролла, Миссури.",
       "founded": 1870,
       "students": "≈7 000",
       "site": "mst.edu"
@@ -3735,7 +3959,7 @@ window.EA_CONTENT_PUBLISHED = {
       "site": "csuohio.edu"
     },
     "RMU": {
-      "about": "Частный бизнес-ориентированный университет у Питтсбурга. Специализируется на деловом образовании и IT; высокий процент трудоустройства благодаря связям с корпоративным Питтсбургом.",
+      "about": "Частный бизнес-ориентированный университет у Питтсбурга. Специализируется на деловом образовании и IT; высокий процент трудоустройства благодаря связям с корпоративным Питтсбургом.\n\nСТОИМОСТЬ (2026–27)\nОбучение: $37 090 в год (инженерия и сестринское дело: $40 800), обязательные сборы $1 480, итого около $38 570.\n\nСТИПЕНДИИ\nИностранным первокурсникам скидка на обучение по взвешенному GPA: от $11 000 (GPA ниже 2.5) до $28 000 (GPA 3.8+) в год. GPA 3.4–3.79 даёт $26 000, 3.1–3.39 даёт $23 000.\n\nПРОГРАММЫ\nБизнес-школа (бухучёт, финансы, менеджмент), инженерия, Computer Science и кибербезопасность, сестринское дело, коммуникации и медиа, спортивный менеджмент. Питтсбург.",
       "founded": 1921,
       "students": "≈5 000",
       "site": "rmu.edu"
@@ -3747,145 +3971,145 @@ window.EA_CONTENT_PUBLISHED = {
       "site": "belmont.edu"
     },
     "OCU": {
-      "about": "Частный университет в Оклахома-Сити с сильными традициями в исполнительских искусствах, праве и бизнесе. Атмосферный кампус в историческом районе, персональный подход.",
+      "about": "Частный университет в Оклахома-Сити с сильными традициями в исполнительских искусствах, праве и бизнесе. Атмосферный кампус в историческом районе, персональный подход.\n\nСТОИМОСТЬ\nОбучение и сборы: $35 948 в год (2025–26, по данным CollegeData).\n\nСТИПЕНДИИ\nДля иностранцев есть International Academic Scholarship, сумма на сайте не указана.\n\nПРОГРАММЫ\nМузыка и театр (школа Wanda L. Bass, известная мюзиклами), танец, бизнес-школа Meinders, сестринское дело, право, Computer Science.",
       "founded": 1904,
       "students": "≈3 000",
       "site": "okcu.edu"
     },
     "UWyo": {
-      "about": "Флагманский университет Вайоминга в Скалистых горах (#222 US News). Один из самых доступных для иностранцев государственных вузов; сильны горная инженерия и агробизнес.",
+      "about": "Флагманский университет Вайоминга в Скалистых горах (#222 US News). Один из самых доступных для иностранцев государственных вузов; сильны горная инженерия и агробизнес.\n\nСТОИМОСТЬ\nБлочная ставка для нерезидентов за 12–18 кредитов в семестр, точная цена на 2026–27 на сайте в калькуляторе. Плюс сборы на программы и $65 технологический сбор за семестр.\n\nСТИПЕНДИИ\nBrown and Gold Commitment для иностранцев: $8 000 в год при GPA 3.4–4.0, $5 000 при GPA 3.0–3.39.\n\nПРОГРАММЫ\nИнженерия (нефтяная, химическая), энергетика, сельское хозяйство и экология, бизнес, Computer Science, кинезиология. Ларами, Вайоминг.",
       "founded": 1886,
       "students": "≈12 000",
       "site": "uwyo.edu"
     },
     "UPortland": {
-      "about": "Иезуитский университет на холме над Портлендом с видом на Маунт-Худ. Атмосферный зелёный кампус; сильны сестринское дело, инженерия и бизнес; партнёрства с Nike и Intel.",
+      "about": "Иезуитский университет на холме над Портлендом с видом на Маунт-Худ. Атмосферный зелёный кампус; сильны сестринское дело, инженерия и бизнес; партнёрства с Nike и Intel.\n\nСТОИМОСТЬ\nОбучение: $58 800 в год (2025–26), сборы $1 250. Страховка около $3 300 в год.\n\nСТИПЕНДИИ\nИностранцы получают те же merit-стипендии, что и американцы. Суммы на сайте не указаны.\n\nПРОГРАММЫ\nСестринское дело (одно из лучших на Западе США), инженерия (механика, электротехника, Computer Science), бизнес-школа Pamplin, педагогика, коммуникации. Католический университет в Портленде.",
       "founded": 1901,
       "students": "≈4 000",
       "site": "up.edu"
     },
     "RuCamden": {
-      "about": "Кампус Ратгерса (топ-50 США) в Кам дене напротив Филадельфии. Полные дипломы Ратгерса по более доступным ценам; сильны бизнес, криминальное правосудие и право.",
+      "about": "Кампус Ратгерса (топ-50 США) в Кам дене напротив Филадельфии. Полные дипломы Ратгерса по более доступным ценам; сильны бизнес, криминальное правосудие и право.\n\nСТОИМОСТЬ\nДля иногородних и иностранцев: около $19 000 за семестр, примерно $38 000 в год (колледж искусств и наук Camden).\n\nСТИПЕНДИИ\nОтдельных стипендий для иностранцев на сайте нет.\n\nПРОГРАММЫ\nБизнес-школа, сестринское дело, Computer Science, право, психология, криминология, биология. Кампус Rutgers в Камдене, напротив Филадельфии.",
       "founded": 1950,
       "students": "≈7 000",
       "site": "camden.rutgers.edu"
     },
     "UtahTech": {
-      "about": "Государственный университет на юге Юты в живописном каньонном ландшафте Сент-Джорджа. Одни из самых низких цен на обучение в США; практические IT и бизнес-программы.",
+      "about": "Государственный университет на юге Юты в живописном каньонном ландшафте Сент-Джорджа. Одни из самых низких цен на обучение в США; практические IT и бизнес-программы.\n\nСТОИМОСТЬ\nДля иностранцев: обучение $17 374, сборы $872 и сбор для иностранцев $200, итого $18 446 в год (2024–25).\n\nСТИПЕНДИИ\nИностранным первокурсникам скидка $5 500 на первый год (не для тех, кому нужен ESL). Продолжающим и переводящимся: International Merit Scholarship $5 500 в год.\n\nПРОГРАММЫ\nComputer Science и разработка ПО, инженерия, бизнес, медицинские профессии, цифровые медиа, педагогика. Сент-Джордж, Юта.",
       "founded": 1911,
       "students": "≈14 000",
       "site": "utahtech.edu"
     },
     "UWEC": {
-      "about": "Государственный университет системы UW в Ого-Клере с живописным кампусом. Один из самых дружелюбных к иностранным студентам вузов Среднего Запада; сильны бизнес и журналистика.",
+      "about": "Государственный университет системы UW в Ого-Клере с живописным кампусом. Один из самых дружелюбных к иностранным студентам вузов Среднего Запада; сильны бизнес и журналистика.\n\nСТОИМОСТЬ (2026–27)\nДля нерезидентов и иностранцев: около $10 267 за семестр (обучение и обязательные сборы), около $20 534 в год. По данным расписания цен University of Wisconsin.\n\nСТИПЕНДИИ\nОтдельные стипендии для иностранцев на сайте кампуса не указаны.\n\nПРОГРАММЫ\nСестринское дело, бизнес и бухучёт, Computer Science, коммуникации и журналистика, педагогика, биология. Один из лучших вузов системы University of Wisconsin.",
       "founded": 1916,
       "students": "≈12 000",
       "site": "uwec.edu"
     },
     "UWGB": {
-      "about": "Государственный университет Висконсина в Грин-Бее — доступный старт в американское образование. Сильны экология, бизнес и межкультурные коммуникации; небольшие группы.",
+      "about": "Государственный университет Висконсина в Грин-Бее — доступный старт в американское образование. Сильны экология, бизнес и межкультурные коммуникации; небольшие группы.\n\nСТОИМОСТЬ (2026–27)\nДля нерезидентов и иностранцев: около $8 861 за семестр (обучение и обязательные сборы), около $17 721 в год. По данным расписания цен University of Wisconsin.\n\nСТИПЕНДИИ\nОтдельные стипендии для иностранцев на сайте кампуса не указаны.\n\nПРОГРАММЫ\nБизнес, Computer Science, сестринское дело, науки об окружающей среде, психология, педагогика. Кампус на берегу залива Грин-Бей.",
       "founded": 1965,
       "students": "≈9 000",
       "site": "uwgb.edu"
     },
     "UWWW": {
-      "about": "Один из крупнейших кампусов системы UW с сильным бизнес-факультетом. Выгодное соотношение цена/качество; 80+ программ, включая ранние форматы MBA.",
+      "about": "Один из крупнейших кампусов системы UW с сильным бизнес-факультетом. Выгодное соотношение цена/качество; 80+ программ, включая ранние форматы MBA.\n\nСТОИМОСТЬ (2026–27)\nДля нерезидентов и иностранцев: около $9 543 за семестр (обучение и обязательные сборы), около $19 085 в год. По данным расписания цен University of Wisconsin.\n\nСТИПЕНДИИ\nОтдельные стипендии для иностранцев на сайте кампуса не указаны.\n\nПРОГРАММЫ\nБизнес-школа (одна из крупнейших в Висконсине: бухучёт, финансы, маркетинг), Computer Science, коммуникации, педагогика, психология.",
       "founded": 1868,
       "students": "≈12 000",
       "site": "uww.edu"
     },
     "UWRF": {
-      "about": "Государственный кампус системы UW в живописном Ривер-Фолс. Одни из самых низких цен в США; сильны агробизнес, коммуникации и педагогика.",
+      "about": "Государственный кампус системы UW в живописном Ривер-Фолс. Одни из самых низких цен в США; сильны агробизнес, коммуникации и педагогика.\n\nСТОИМОСТЬ (2026–27)\nДля нерезидентов и иностранцев: около $9 256 за семестр (обучение и обязательные сборы), около $18 511 в год. По данным расписания цен University of Wisconsin.\n\nСТИПЕНДИИ\nОтдельные стипендии для иностранцев на сайте кампуса не указаны.\n\nПРОГРАММЫ\nСельское хозяйство и пищевые технологии, бизнес, педагогика, Computer Science, ветеринарные и биологические науки. Рядом Миннеаполис.",
       "founded": 1874,
       "students": "≈6 000",
       "site": "uwrf.edu"
     },
     "UWSup": {
-      "about": "Самый доступный кампус системы UW у берегов озера Верхнее. Небольшие группы, персональный подход; сильны транспортная логистика и морские технологии.",
+      "about": "Самый доступный кампус системы UW у берегов озера Верхнее. Небольшие группы, персональный подход; сильны транспортная логистика и морские технологии.\n\nСТОИМОСТЬ (2026–27)\nДля нерезидентов и иностранцев: около $8 977 за семестр (обучение и обязательные сборы), около $17 953 в год. По данным расписания цен University of Wisconsin.\n\nСТИПЕНДИИ\nИностранцам скидка NTW Award $5 900 (GPA 2.9–3.39) или NTW Scholar Award $8 100 (GPA 3.4–4.0) в год.\n\nПРОГРАММЫ\nБизнес, Computer Science, транспорт и логистика (морской порт), педагогика, социальная работа, искусство. Маленький кампус на озере Верхнее.",
       "founded": 1893,
       "students": "≈2 600",
       "site": "uwsuper.edu"
     },
     "UWSP": {
-      "about": "Кампус системы UW в Стивенс-Пойнте — лидер по экологическим программам. Один из «зелёных» университетов США; сильны управление природными ресурсами и бизнес.",
+      "about": "Кампус системы UW в Стивенс-Пойнте — лидер по экологическим программам. Один из «зелёных» университетов США; сильны управление природными ресурсами и бизнес.\n\nСТОИМОСТЬ (2026–27)\nДля нерезидентов и иностранцев: около $9 447 за семестр (обучение и обязательные сборы), около $18 893 в год. По данным расписания цен University of Wisconsin.\n\nСТИПЕНДИИ\nОтдельные стипендии для иностранцев на сайте кампуса не указаны.\n\nПРОГРАММЫ\nПриродопользование и лесное хозяйство (одна из лучших программ в США), бизнес, Computer Science, сестринское дело, педагогика, музыка.",
       "founded": 1894,
       "students": "≈8 000",
       "site": "uwsp.edu"
     },
     "UISG": {
-      "about": "Государственный университет Иллинойса в столице штата Спрингфилде. Онлайн и очное обучение; сильны государственное управление, бизнес и образовательные технологии.",
+      "about": "Государственный университет Иллинойса в столице штата Спрингфилде. Онлайн и очное обучение; сильны государственное управление, бизнес и образовательные технологии.\n\nСТОИМОСТЬ (2026–27)\nДля нерезидентов: обучение $19 995 и обязательные сборы $3 000, итого около $23 000 в год (15 кредитов в семестр).\n\nСТИПЕНДИИ\nОтдельные стипендии для иностранцев на сайте не указаны.\n\nПРОГРАММЫ\nComputer Science и кибербезопасность, бизнес и бухучёт, госуправление и политология (столица Иллинойса), коммуникации, психология. Небольшой кампус системы University of Illinois.",
       "founded": 1969,
       "students": "≈5 500",
       "site": "uis.edu"
     },
     "UAF": {
-      "about": "Флагманский исследовательский университет Аляски в арктическом Фэрбанксе. Мировой центр изучения Арктики и северного сияния; сильны инженерия, геофизика и коренные народы.",
+      "about": "Флагманский исследовательский университет Аляски в арктическом Фэрбанксе. Мировой центр изучения Арктики и северного сияния; сильны инженерия, геофизика и коренные народы.\n\nСТОИМОСТЬ\n2026–27: для иностранцев $934 за кредит на основном кампусе, около $28 000 в год за 30 кредитов, плюс сборы. С осени 2027 надбавку для нерезидентов отменяют: иностранцы будут платить как жители Аляски, $310 за кредит (около $9 300 в год).\n\nСТИПЕНДИИ\nОтдельные стипендии для иностранцев на сайте не указаны.\n\nПРОГРАММЫ\nАрктические и полярные исследования, геофизика, инженерия (нефтяная, горная), биология дикой природы, Computer Science, бизнес. Фэрбанкс, Аляска.",
       "founded": 1917,
       "students": "≈9 000",
       "site": "uaf.edu"
     },
     "Bellarmine": {
-      "about": "Католический университет в Луисвилле, штат Кентукки. Персональный подход; сильны бизнес, медсёстры и психология; стипендии от 50% для иностранных студентов.",
+      "about": "Католический университет в Луисвилле, штат Кентукки. Персональный подход; сильны бизнес, медсёстры и психология; стипендии от 50% для иностранных студентов.\n\nСТОИМОСТЬ (2026–27)\nОбучение: $50 660 в год, сборы: $1 600, итого $52 260.\n\nСТИПЕНДИИ\nMerit-стипендии есть, суммы для иностранцев на сайте не указаны.\n\nПРОГРАММЫ\nСестринское дело и здравоохранение (физиотерапия, респираторная терапия), бизнес-школа Rubel, Computer Science и data science, коммуникации, психология. Католический университет в Луисвилле.",
       "founded": 1950,
       "students": "≈3 000",
       "site": "bellarmine.edu"
     },
     "CarrollU": {
-      "about": "Частный университет у Милуоки (Уокеша, Висконсин). Сильны психология, спортивные науки и бизнес; один из ведущих вузов Висконсина по трудоустройству выпускников.",
+      "about": "Частный университет у Милуоки (Уокеша, Висконсин). Сильны психология, спортивные науки и бизнес; один из ведущих вузов Висконсина по трудоустройству выпускников.\n\nСТОИМОСТЬ\nС 2027–28 университет снизил цену на 40%: обучение $26 800 в год, общие сборы отменены. Проживание и питание заморожены.\n\nСТИПЕНДИИ\nMerit-стипендии иностранным первокурсникам (2027–28): $2 000, $3 000, $5 000, $7 000 или $9 000 в год по оценкам и тестам, продлеваются автоматически.\n\nПРОГРАММЫ\nЗдравоохранение (физиотерапия, сестринское дело, ассистент врача), Computer Science, бизнес, психология, музыкальный театр. Уокешо, рядом Милуоки.",
       "founded": 1846,
       "students": "≈3 400",
       "site": "carrollu.edu"
     },
     "DeanC": {
-      "about": "Уютный частный колледж в часе от Бостона. Идеален для адаптации к американской системе; даёт двухлетнее foundation и возможность перевода в крупные университеты.",
+      "about": "Уютный частный колледж в часе от Бостона. Идеален для адаптации к американской системе; даёт двухлетнее foundation и возможность перевода в крупные университеты.\n\nСТОИМОСТЬ (2026–27)\nОбучение: $49 444 в год, обязательные сборы: $550, итого $49 994.\n\nСТИПЕНДИИ\nОтдельные суммы стипендий для иностранцев на сайте не указаны.\n\nПРОГРАММЫ\nТанец и театр (одни из сильнейших программ колледжа), спортивный менеджмент, бизнес, психология, коммуникации. Небольшой частный колледж в Франклине, Массачусетс, 45 минут от Бостона.",
       "founded": 1865,
       "students": "≈1 500",
       "site": "dean.edu"
     },
     "Eureka": {
-      "about": "Один из старейших либеральных колледжей Иллинойса, alma mater Рональда Рейгана. Бесплатное обучение на летних программах; персональный подход и активная студенческая жизнь.",
+      "about": "Один из старейших либеральных колледжей Иллинойса, alma mater Рональда Рейгана. Бесплатное обучение на летних программах; персональный подход и активная студенческая жизнь.\n\nСТОИМОСТЬ (2026–27)\nОбучение: $29 705 в год, плюс сборы за активность и технологии около $1 000. Итого около $30 700.\n\nСТИПЕНДИИ\nEureka Scholars Award: от $3 500 до $10 000 в год по GPA. Есть и дополнительные гранты от $1 000 до $6 000. Берут ли иностранцев на эти стипендии, сайт не уточняет.\n\nПРОГРАММЫ\nБизнес, педагогика, психология, биология, история и политология. Маленький гуманитарный колледж в Иллинойсе.",
       "founded": 1855,
       "students": "≈ 600",
       "site": "eureka.edu"
     },
     "Felician": {
-      "about": "Католический университет в Нью-Джерси в 20 минутах от Нью-Йорка. Сильны сестринское дело, образование и бизнес; отличное соотношение цены и качества для региона.",
+      "about": "Католический университет в Нью-Джерси в 20 минутах от Нью-Йорка. Сильны сестринское дело, образование и бизнес; отличное соотношение цены и качества для региона.\n\nСТОИМОСТЬ\nОбучение и сборы для иностранцев на бакалавриате: $35 700 в год (на сайте не указано, за какой год).\n\nСТИПЕНДИИ\nПервокурсникам-иностранцам: от $5 000 до $20 000 в год по оценкам. Студентам по переводу: от $4 000 до $20 000 (GPA от 2.5), членам Phi Theta Kappa ещё $3 000. Магистрантам: $1 000 в год.\n\nПРОГРАММЫ\nСестринское дело и здравоохранение, кибербезопасность и Computer Science, бизнес, финансы, биология, искусство. Католический университет в Нью-Джерси, 16 км от Нью-Йорка.",
       "founded": 1942,
       "students": "≈2 000",
       "site": "felician.edu"
     },
     "Hanover": {
-      "about": "Один из старейших частных колледжей Индианы на берегу реки Огайо. Очень маленькие группы (12–15 чел.), живописный кампус; Merit-стипендии до $24 000 в год.",
+      "about": "Один из старейших частных колледжей Индианы на берегу реки Огайо. Очень маленькие группы (12–15 чел.), живописный кампус; Merit-стипендии до $24 000 в год.\n\nСТОИМОСТЬ (2026–27)\nОбучение: $46 232 в год (зафиксировано на 4 года), сборы: $1 755. Полная стоимость с проживанием, питанием и страховкой около $64 300.\n\nСТИПЕНДИИ\nВсе зачисленные иностранцы автоматически получают стипендию HAQ: $32 000 в год на 4 года.\n\nПРОГРАММЫ\nГуманитарные и естественные науки: бизнес, экономика, биология, химия, психология, Computer Science. Небольшой колледж на берегу реки Огайо в Индиане.",
       "founded": 1827,
       "students": "≈1 000",
       "site": "hanover.edu"
     },
     "Hartwick": {
-      "about": "Старинный либеральный колледж в горах Катскилл, штат Нью-Йорк. Уникальный однолетний январский J-Term; сильны естественные науки, управление и антропология.",
+      "about": "Старинный либеральный колледж в горах Катскилл, штат Нью-Йорк. Уникальный однолетний январский J-Term; сильны естественные науки, управление и антропология.\n\nСТОИМОСТЬ\nС 2027–28 колледж снизил цену: обучение $25 000 в год. Проживание и питание около $17 000.\n\nСТИПЕНДИИ\nДо $10 000 в год. Есть ограниченная помощь по нуждаемости.\n\nПРОГРАММЫ\nСестринское дело, бизнес, биология и химия, музыка и искусство, Computer Science. Гуманитарный колледж в Уонте, штат Нью-Йорк.",
       "founded": 1797,
       "students": "≈1 100",
       "site": "hartwick.edu"
     },
     "Hiram": {
-      "about": "Либеральный колледж в сельской Огайо с инновационным учебным планом. Уникальный формат: 12 недель основных занятий + 3 интенсивных недели проекта; стипендии до 100%.",
+      "about": "Либеральный колледж в сельской Огайо с инновационным учебным планом. Уникальный формат: 12 недель основных занятий + 3 интенсивных недели проекта; стипендии до 100%.\n\nСТОИМОСТЬ (2027–28)\nОбучение: $33 500 в год, сборы: $750, итого $34 250. С проживанием и питанием около $47 650.\n\nСТИПЕНДИИ\nGlobal Scholarship для иностранцев: до $18 000 в год (2027–28), по итогам рассмотрения заявки.\n\nПРОГРАММЫ\nБиомедицинские науки, сестринское дело, бизнес, Computer Science, экология, психология. Гуманитарный колледж в Огайо.",
       "founded": 1850,
       "students": "≈1 000",
       "site": "hiram.edu"
     },
     "HolyCross": {
-      "about": "Небольшой католический колледж у Notre Dame (Индиана). Пользуется ресурсами соседнего Notre Dame; сильны теология и гуманитарные науки; уютный студенческий кампус.",
+      "about": "Небольшой католический колледж у Notre Dame (Индиана). Пользуется ресурсами соседнего Notre Dame; сильны теология и гуманитарные науки; уютный студенческий кампус.\n\nСТОИМОСТЬ (2026–27)\nОбучение: $37 470 в год, общий сбор: $1 500, итого $38 970. Проживание и питание: $13 600.\n\nСТИПЕНДИИ\nОтдельные суммы для иностранцев на сайте не указаны.\n\nПРОГРАММЫ\nБизнес, психология, биология, коммуникации, педагогика. Католический колледж в Нотр-Даме, Индиана, рядом с University of Notre Dame. Через программу Gateway можно перевестись в Notre Dame.",
       "founded": 1966,
       "students": "≈1 500",
       "site": "hcc-nd.edu"
     },
     "IllinoisWes": {
-      "about": "Элитный либеральный колледж в Блумингтоне, Иллинойс. Один из самых высоких показателей трудоустройства среди малых колледжей; сильны бизнес, исполнительские искусства и науки.",
+      "about": "Элитный либеральный колледж в Блумингтоне, Иллинойс. Один из самых высоких показателей трудоустройства среди малых колледжей; сильны бизнес, исполнительские искусства и науки.\n\nСТОИМОСТЬ (2025–26, свежее на сайте нет)\nОбучение: $59 226 в год, сбор за активность: $204. Полный бюджет первого года с проживанием и страховкой около $78 500.\n\nСТИПЕНДИИ\nMerit-стипендии иностранцам до $38 000 в год, на 4 года. Рассматривают автоматически при подаче заявки. Через CSS Profile можно попросить дополнительную помощь.\n\nПРОГРАММЫ\nБизнес и экономика, сестринское дело, биология и химия, музыка и театр, Computer Science. Сильный гуманитарный университет в Блумингтоне, Иллинойс.",
       "founded": 1850,
       "students": "≈1 700",
       "site": "iwu.edu"
     },
     "Lakeland": {
-      "about": "Частный университет у Висконсинского озера Мичиган. Доступные цены и гибкие онлайн-программы; один из первых в США начал предлагать полностью онлайн-степени.",
+      "about": "Частный университет у Висконсинского озера Мичиган. Доступные цены и гибкие онлайн-программы; один из первых в США начал предлагать полностью онлайн-степени.\n\nСТОИМОСТЬ (2025–26)\nДля иностранцев на бакалавриате: обучение $32 900 в год, сборы $1 616, итого $34 516.\n\nСТИПЕНДИИ\nОтдельные суммы для иностранцев на сайте не указаны.\n\nПРОГРАММЫ\nБизнес и бухучёт, Computer Science, педагогика, биология, психология. Шебойган, Висконсин.",
       "founded": 1862,
       "students": "≈3 500",
       "site": "lakeland.edu"
@@ -3897,163 +4121,163 @@ window.EA_CONTENT_PUBLISHED = {
       "site": "lewisu.edu"
     },
     "McMurry": {
-      "about": "Методистский университет в техасском Абилине. Небольшой кампус с персональным подходом; сильны бизнес, образование и исполнительские искусства; стипендии до $18 000.",
+      "about": "Методистский университет в техасском Абилине. Небольшой кампус с персональным подходом; сильны бизнес, образование и исполнительские искусства; стипендии до $18 000.\n\nСТОИМОСТЬ (2026–27)\nОбучение: $34 284 в год, сборы около $530, итого $34 814. С проживанием и питанием $44 720.\n\nСТИПЕНДИИ\nИностранцам: от $16 000 до $18 000 в год.\n\nПРОГРАММЫ\nСестринское дело, бизнес, биология, педагогика, психология. Методистский университет в Абилине, Техас.",
       "founded": 1923,
       "students": "≈1 200",
       "site": "mcm.edu"
     },
     "MGHIHP": {
-      "about": "Специализированный медицинский институт системы массачусетской больницы MGH (Harvard-affiliated). Программы физиотерапии, речевой патологии и медсестёр уровня PhD/магистр.",
+      "about": "Специализированный медицинский институт системы массачусетской больницы MGH (Harvard-affiliated). Программы физиотерапии, речевой патологии и медсестёр уровня PhD/магистр.\n\nСТОИМОСТЬ (2026–27)\nОплата за кредит, общая цена зависит от программы. Ускоренный бакалавриат по сестринскому делу (ABSN): $87 200 за всю программу. Physician Assistant: $129 000. Occupational Therapy: $163 600. Doctor of Physical Therapy: $173 400. Плюс сборы $125 за кредит.\n\nСТИПЕНДИИ\nОтдельные стипендии для иностранцев на сайте не указаны.\n\nПРОГРАММЫ\nТолько здравоохранение: сестринское дело, физиотерапия, эрготерапия, ассистент врача, логопедия. Аспирантская школа при Mass General Brigham в Бостоне.",
       "founded": 1977,
       "students": "≈1 400",
       "site": "mghihp.edu"
     },
     "Moravian": {
-      "about": "Один из старейших университетов США (1742) в Вифлееме, Пенсильвания. Соединяет либеральное образование и профессиональную подготовку; сильны бизнес, психология и музыка.",
+      "about": "Один из старейших университетов США (1742) в Вифлееме, Пенсильвания. Соединяет либеральное образование и профессиональную подготовку; сильны бизнес, психология и музыка.\n\nСТОИМОСТЬ (2026–27)\nОбучение: $54 810 в год, сборы $2 440, итого $57 250.\n\nСТИПЕНДИИ\nСтипендия при поступлении для иностранцев: до $25 000 в год, на 5 лет. Зависит от оценок и уровня английского.\n\nПРОГРАММЫ\nСестринское дело и здравоохранение, бизнес, Computer Science, музыка, психология. Один из старейших вузов США, Вифлеем, Пенсильвания.",
       "founded": 1742,
       "students": "≈2 000",
       "site": "moravian.edu"
     },
     "MtStMary": {
-      "about": "Второй старейший католический университет США в горах Мэриленда. Сильны бизнес, сестринское дело и либеральные искусства; семинария на кампусе придаёт уникальный характер.",
+      "about": "Второй старейший католический университет США в горах Мэриленда. Сильны бизнес, сестринское дело и либеральные искусства; семинария на кампусе придаёт уникальный характер.\n\nСТОИМОСТЬ (2026–27)\nОбучение: $50 000 в год, сервисный сбор: $1 800, итого $51 800. Проживание и питание около $16 000.\n\nСТИПЕНДИИ\nОтдельные суммы для иностранцев на сайте не указаны. Программа Maryland Tuition Promise (обучение не дороже $12 500 с осени 2027) рассчитана на жителей Мэриленда.\n\nПРОГРАММЫ\nБизнес, Computer Science и кибербезопасность, биология, сестринское дело, криминология. Католический университет в Эммитсбурге, Мэриленд.",
       "founded": 1808,
       "students": "≈2 500",
       "site": "msmary.edu"
     },
     "OhioWes": {
-      "about": "Престижный либеральный колледж Огайо с программой OWU-Connection — обязательный практический проект за рубежом или в бизнесе. Сильны естественные науки и политика.",
+      "about": "Престижный либеральный колледж Огайо с программой OWU-Connection — обязательный практический проект за рубежом или в бизнесе. Сильны естественные науки и политика.\n\nСТОИМОСТЬ (2027–28)\nОбучение: $57 080 в год, сборы: $665, итого $57 745. С проживанием и питанием около $74 100.\n\nСТИПЕНДИИ\nBashford International Scholarship: $37 000 в год всем подходящим иностранцам, на 8 семестров. Отдельная заявка не нужна, от GPA и тестов не зависит. Есть ещё кафедральные награды и ограниченная помощь по нуждаемости.\n\nПРОГРАММЫ\nЭкономика и бизнес, Computer Science, нейронауки, биология, психология, искусство и музыка. Гуманитарный университет в Огайо.",
       "founded": 1842,
       "students": "≈1 500",
       "site": "owu.edu"
     },
     "PalmBeach": {
-      "about": "Христианский университет на Атлантическом побережье Флориды в Уэст-Палм-Бич. Солнечный кампус; сильны бизнес, музыка и уголовное правосудие; Merit-стипендии до $20 000.",
+      "about": "Христианский университет на Атлантическом побережье Флориды в Уэст-Палм-Бич. Солнечный кампус; сильны бизнес, музыка и уголовное правосудие; Merit-стипендии до $20 000.\n\nСТОИМОСТЬ (2026–27)\nОбучение: $43 000 в год для очного бакалавриата. Проживание и питание оплачиваются отдельно.\n\nСТИПЕНДИИ\nОтдельные суммы для иностранцев на сайте не указаны.\n\nПРОГРАММЫ\nБизнес, сестринское дело, фармация, музыка, психология, богословие. Христианский университет в Уэст-Палм-Бич, Флорида.",
       "founded": 1968,
       "students": "≈3 500",
       "site": "pba.edu"
     },
     "RandolphC": {
-      "about": "Небольшой либеральный колледж в Линчберге, Вирджиния. Один из немногих оставшихся истинных liberal arts colleges; персональный подход и 100% финансовая прозрачность.",
+      "about": "Небольшой либеральный колледж в Линчберге, Вирджиния. Один из немногих оставшихся истинных liberal arts colleges; персональный подход и 100% финансовая прозрачность.\n\nСТОИМОСТЬ (2027–28)\nОбучение: $33 750 в год, сборы около $1 090. С проживанием и питанием $48 690.\n\nСТИПЕНДИИ\nКаждый иностранец получает не меньше $14 000 в год. WildCat Commitment добавляет до $5 000 по GPA. По данным колледжа, в итоге первый год обходится в $28 000–33 000 с проживанием.\n\nПРОГРАММЫ\nБиология, экология, бизнес, психология, театр и искусство. Гуманитарный колледж в Линчберге, Вирджиния.",
       "founded": 1891,
       "students": "≈ 600",
       "site": "randolphcollege.edu"
     },
     "SaintMaryMN": {
-      "about": "Католический университет в живописной Уиноне на реке Миссисипи, Миннесота. Сильны бизнес, образование и искусства; кампусы в Уиноне и Миннеаполисе-Сент-Поле.",
+      "about": "Католический университет в живописной Уиноне на реке Миссисипи, Миннесота. Сильны бизнес, образование и искусства; кампусы в Уиноне и Миннеаполисе-Сент-Поле.\n\nСТОИМОСТЬ (2026–27)\nОбучение: $47 680 в год. С проживанием, питанием и сборами около $60 400.\n\nСТИПЕНДИИ\nMerit-стипендии иностранцам начисляются автоматически, по GPA: от $25 500 до $30 000 в год (Presidential от 4.0, Trustee от 3.78, De LaSalle от 3.40, Dean's от 3.02). Студентам по переводу: $27 000–29 000. Нужно жить в кампусе.\n\nПРОГРАММЫ\nБизнес и бухучёт, биология, Computer Science, психология, педагогика, сестринское дело. Католический университет в Вайноне, Миннесота.",
       "founded": 1912,
       "students": "≈5 000",
       "site": "smumn.edu"
     },
     "SalveRegina": {
-      "about": "Католический университет в историческом Ньюпорте, Род-Айленд у океана. Сильны криминальное правосудие, бизнес и международные отношения; уникальные «позолоченные особняки» как корпуса.",
+      "about": "Католический университет в историческом Ньюпорте, Род-Айленд у океана. Сильны криминальное правосудие, бизнес и международные отношения; уникальные «позолоченные особняки» как корпуса.\n\nСТОИМОСТЬ (2026–27)\nОбучение: $26 800 за семестр, около $53 600 в год. Проживание, питание и страховка оплачиваются отдельно.\n\nСТИПЕНДИИ\nСуммы для иностранцев на сайте не указаны.\n\nПРОГРАММЫ\nСестринское дело, бизнес, кибербезопасность, криминалистика, психология, морская биология. Католический университет в Ньюпорте, Род-Айленд.",
       "founded": 1934,
       "students": "≈2 700",
       "site": "salve.edu"
     },
     "Schreiner": {
-      "about": "Небольшой частный университет в Hill Country Техаса. Один из немногих вузов США со специальной программой для студентов с дислексией и СДВГ; стипендии до $16 000.",
+      "about": "Небольшой частный университет в Hill Country Техаса. Один из немногих вузов США со специальной программой для студентов с дислексией и СДВГ; стипендии до $16 000.\n\nСТОИМОСТЬ\nОбучение: $41 650 в год (2026–27) и $43 316 (2027–28). Сборы оплачиваются отдельно.\n\nСТИПЕНДИИ\nMerit-стипендии иностранцам по GPA и тестам, суммы на сайте не указаны.\n\nПРОГРАММЫ\nСестринское дело, бизнес, биология, кинезиология, педагогика. Небольшой университет в Керрвилле, Техас.",
       "founded": 1923,
       "students": "≈1 300",
       "site": "schreiner.edu"
     },
     "StBon": {
-      "about": "Францисканский университет у государственного леса на западе Нью-Йорка. Сильны журналистика (alumni CNN, NBC), бизнес и образование; уютный кампус с часовней-базиликой.",
+      "about": "Францисканский университет у государственного леса на западе Нью-Йорка. Сильны журналистика (alumni CNN, NBC), бизнес и образование; уютный кампус с часовней-базиликой.\n\nСТОИМОСТЬ (2026–27)\nОбучение: $43 995 в год, сборы: $1 525, итого $45 520. Новым студентам разовый сбор $650.\n\nСТИПЕНДИИ\nАкадемические стипендии до $26 000 в год (до $100 000 за 4 года), по оценкам. Для граждан некоторых стран удерживается налог 14% со стипендии.\n\nПРОГРАММЫ\nЖурналистика и коммуникации (школа Jandoli), бизнес, сестринское дело, биология, кибербезопасность. Францисканский университет на западе штата Нью-Йорк.",
       "founded": 1858,
       "students": "≈2 000",
       "site": "sbu.edu"
     },
     "StCatherine": {
-      "about": "Одно из крупнейших католических университетов для женщин в США (Сент-Пол, Миннесота). Сильны медицина, образование и бизнес; совместные программы с окружающими университетами.",
+      "about": "Одно из крупнейших католических университетов для женщин в США (Сент-Пол, Миннесота). Сильны медицина, образование и бизнес; совместные программы с окружающими университетами.\n\nСТОИМОСТЬ (2026–27)\nОбучение: $26 944 за семестр, около $53 900 в год. На 2027–28: $27 760 за семестр.\n\nСТИПЕНДИИ\nMcNamee International Student Scholarship: $30 000 в год на 4 года, для очных студенток бакалавриата College for Women. Есть ещё #YouAreWelcomeHere ($5 000 в год, два места), ELS и EducationUSA ($1 500 в год), стипендия на проживание ($3 000).\n\nПРОГРАММЫ\nСестринское дело и здравоохранение, бизнес, биология, психология, педагогика. Бакалавриат (College for Women) только для девушек. Сент-Пол, Миннесота.",
       "founded": 1905,
       "students": "≈4 000",
       "site": "stkate.edu"
     },
     "StMaryCA": {
-      "about": "Католический либеральный колледж в предгорьях Сан-Франциско. Программа Jan Term — месяц погружения в один предмет или международная экспедиция; сильны бизнес и педагогика.",
+      "about": "Католический либеральный колледж в предгорьях Сан-Франциско. Программа Jan Term — месяц погружения в один предмет или международная экспедиция; сильны бизнес и педагогика.\n\nСТОИМОСТЬ (2026–27)\nОбучение: $61 416 в год, плюс студенческие сборы около $640. Итого около $62 000.\n\nСТИПЕНДИИ\nСуммы для иностранцев на сайте не указаны.\n\nПРОГРАММЫ\nБизнес и экономика, кинезиология, биология, коммуникации, психология. Католический колледж в Мораге, район Сан-Франциско.",
       "founded": 1863,
       "students": "≈4 500",
       "site": "stmarys-ca.edu"
     },
     "StThomasAQ": {
-      "about": "Католический университет в пригороде Нью-Йорка (Спаркилл, 17 миль до Манхэттена). Прямой доступ к стажировкам в Нью-Йорке; сильны бизнес и образование.",
+      "about": "Католический университет в пригороде Нью-Йорка (Спаркилл, 17 миль до Манхэттена). Прямой доступ к стажировкам в Нью-Йорке; сильны бизнес и образование.\n\nСТОИМОСТЬ (2026–27)\nОбучение и сборы для иностранцев: около $42 800 в год. С проживанием, питанием и прочим около $64 150.\n\nСТИПЕНДИИ\nСуммы для иностранцев на сайте не указаны.\n\nПРОГРАММЫ\nБизнес, кибербезопасность, биология, педагогика, криминология, психология. Спаркилл, штат Нью-Йорк, 30 минут от Манхэттена.",
       "founded": 1952,
       "students": "≈2 000",
       "site": "stac.edu"
     },
     "TrinityCC": {
-      "about": "Реформатский христианский колледж у Чикаго (Пэлос-Хайтс, Иллинойс). Сильны образование, бизнес и исполнительские искусства; прямой доступ к чикагской экономике.",
+      "about": "Реформатский христианский колледж у Чикаго (Пэлос-Хайтс, Иллинойс). Сильны образование, бизнес и исполнительские искусства; прямой доступ к чикагской экономике.\n\nСТОИМОСТЬ\nКолледж снизил цену: обучение $20 580 в год (раньше $33 800). Проживание и сборы оплачиваются отдельно.\n\nСТИПЕНДИИ\nСуммы для иностранцев на сайте не указаны.\n\nПРОГРАММЫ\nСестринское дело, бизнес, педагогика, психология, биология. Христианский колледж в Пэлос-Хайтс, пригород Чикаго.",
       "founded": 1959,
       "students": "≈1 300",
       "site": "trnty.edu"
     },
     "UCharleston": {
-      "about": "Частный университет в Чарлстоне, столице Западной Вирджинии. Практические программы в авиации, фармации и бизнесе; щедрые стипендии для международных студентов.",
+      "about": "Частный университет в Чарлстоне, столице Западной Вирджинии. Практические программы в авиации, фармации и бизнесе; щедрые стипендии для международных студентов.\n\nСТОИМОСТЬ (2026–27)\nОбучение: $33 990 в год, сборы около $500, итого $34 490.\n\nСТИПЕНДИИ\nСуммы для иностранцев на сайте не указаны.\n\nПРОГРАММЫ\nБизнес, сестринское дело, фармация, спортивная медицина, биология. Небольшой частный университет в Чарлстоне, Западная Вирджиния.",
       "founded": 1888,
       "students": "≈1 500",
       "site": "ucwv.edu"
     },
     "UDubuque": {
-      "about": "Частный университет в Дубьюке, Айова, у реки Миссисипи. Авиационные программы (собственный парк самолётов), теология и бизнес; доступные цены для Среднего Запада.",
+      "about": "Частный университет в Дубьюке, Айова, у реки Миссисипи. Авиационные программы (собственный парк самолётов), теология и бизнес; доступные цены для Среднего Запада.\n\nСТОИМОСТЬ (2026–27)\nОбучение: $43 440 в год, студенческие сборы: $2 081, итого $45 521.\n\nСТИПЕНДИИ\nСуммы для иностранцев на сайте не указаны.\n\nПРОГРАММЫ\nАвиация (лётная подготовка и управление), бизнес, сестринское дело, ассистент врача, биология. Пресвитерианский университет в Дубьюке, Айова.",
       "founded": 1852,
       "students": "≈2 200",
       "site": "dbq.edu"
     },
     "UMountUnion": {
-      "about": "Небольшой частный университет в Альянсе, Огайо. Активная студенческая жизнь и более 100 клубов; сильны образование, спорт и предпринимательство; Merit-стипендии до $22 000.",
+      "about": "Небольшой частный университет в Альянсе, Огайо. Активная студенческая жизнь и более 100 клубов; сильны образование, спорт и предпринимательство; Merit-стипендии до $22 000.\n\nСТОИМОСТЬ\nОбучение: $38 300 в год (2026–27) и $39 400 (2027–28), плюс технологический сбор $500. Для сестринского дела и инженерии есть доплата.\n\nСТИПЕНДИИ\nMerit-стипендии иностранцам есть, точные суммы на официальном сайте не указаны.\n\nПРОГРАММЫ\nИнженерия, сестринское дело, бизнес, спортивный менеджмент, биология, педагогика. Альянс, Огайо.",
       "founded": 1846,
       "students": "≈2 200",
       "site": "mountunion.edu"
     },
     "UNE": {
-      "about": "Частный университет на атлантическом побережье Мэна с двумя кампусами. Лучшая остеопатическая медицинская школа в Новой Англии; сильны физиотерапия и морская биология.",
+      "about": "Частный университет на атлантическом побережье Мэна с двумя кампусами. Лучшая остеопатическая медицинская школа в Новой Англии; сильны физиотерапия и морская биология.\n\nСТОИМОСТЬ (2026–27)\nОбучение: $45 960 в год, общий сервисный сбор: $2 080, итого $48 040.\n\nСТИПЕНДИИ\nСуммы для иностранцев на сайте не указаны.\n\nПРОГРАММЫ\nЗдравоохранение (сестринское дело, физиотерапия, фармация, остеопатическая медицина), морская биология, экология, бизнес. Кампусы в Бидефорде и Портленде, Мэн.",
       "founded": 1831,
       "students": "≈8 000",
       "site": "une.edu"
     },
     "URedlands": {
-      "about": "Частный либеральный университет у подножия гор Сан-Бернардино, Калифорния. Уникальный Johnston Center — студент сам составляет свою программу; сильны география и ГИС.",
+      "about": "Частный либеральный университет у подножия гор Сан-Бернардино, Калифорния. Уникальный Johnston Center — студент сам составляет свою программу; сильны география и ГИС.\n\nСТОИМОСТЬ (2025–26, свежее на сайте нет)\nОбучение: $61 932 в год. С проживанием, питанием, сборами и страховкой около $85 000.\n\nСТИПЕНДИИ\nИностранцев рассматривают на merit- и творческие стипендии автоматически. Есть небольшое число отдельных стипендий для иностранцев, суммы не указаны.\n\nПРОГРАММЫ\nБизнес, экология и пространственный анализ (GIS), музыка, Computer Science, психология, коммуникативные расстройства. Редлендс, Южная Калифорния.",
       "founded": 1907,
       "students": "≈3 000",
       "site": "redlands.edu"
     },
     "USaintMary": {
-      "about": "Небольшой католический университет в Ливенуорте, Канзас. Один из самых доступных частных вузов США; сильны бизнес, образование и уход за больными; Merit-стипендии до $16 000.",
+      "about": "Небольшой католический университет в Ливенуорте, Канзас. Один из самых доступных частных вузов США; сильны бизнес, образование и уход за больными; Merit-стипендии до $16 000.\n\nСТОИМОСТЬ (2026–27)\nОбучение: $18 490 за семестр, около $36 980 в год. Сборы около $1 260 в год.\n\nСТИПЕНДИИ\nСуммы для иностранцев на сайте не указаны.\n\nПРОГРАММЫ\nСестринское дело, бизнес, педагогика, биология, психология, спортивные программы. Католический университет в Ливенуорте, Канзас.",
       "founded": 1923,
       "students": "≈1 000",
       "site": "stmary.edu"
     },
     "VirginiaWes": {
-      "about": "Методистский либеральный колледж в Норфолке у Атлантического побережья. Сильны бизнес, криминальное правосудие и образование; уютный кампус в десяти минутах от пляжа.",
+      "about": "Методистский либеральный колледж в Норфолке у Атлантического побережья. Сильны бизнес, криминальное правосудие и образование; уютный кампус в десяти минутах от пляжа.\n\nСТОИМОСТЬ (2026–27)\nОбучение: $38 776 в год, электронные учебники включены. Сборы: $950. Итого около $39 700.\n\nСТИПЕНДИИ\nИностранцы на очном бакалавриате получают merit-стипендию не меньше $24 000 в год. Есть ещё грант $1 000 за посещение кампуса (можно онлайн).\n\nПРОГРАММЫ\nБизнес, Computer Science и кибербезопасность, сестринское дело, биология, педагогика, психология. С 1 июля 2026 года университет называется Batten University. Норфолк / Вирджиния-Бич.",
       "founded": 1961,
       "students": "≈1 500",
       "site": "vwu.edu"
     },
     "WashJeff": {
-      "about": "Один из старейших университетов США (1781) у Питтсбурга. Alumni: президенты и CEO; сильны предпринимательство, биохимия и международный бизнес; Merit-стипендии до $30 000.",
+      "about": "Один из старейших университетов США (1781) у Питтсбурга. Alumni: президенты и CEO; сильны предпринимательство, биохимия и международный бизнес; Merit-стипендии до $30 000.\n\nСТОИМОСТЬ (2024–25, свежее на сайте нет)\nОбучение: $28 570 в год, сборы: $620, итого $29 190.\n\nСТИПЕНДИИ\nInternational Grant: $20 000, автоматически всем зачисленным иностранцам.\n\nПРОГРАММЫ\nБизнес и экономика, биология и подготовка к медицине, Computer Science, психология, политология. Один из старейших колледжей США, Вашингтон, Пенсильвания.",
       "founded": 1781,
       "students": "≈1 600",
       "site": "washjeff.edu"
     },
     "WesternOR": {
-      "about": "Государственный университет в Монмуте, Орегон — один из самых доступных для иностранцев. Сильны образование, IT и социальная работа; небольшие классы, персональный подход.",
+      "about": "Государственный университет в Монмуте, Орегон — один из самых доступных для иностранцев. Сильны образование, IT и социальная работа; небольшие классы, персональный подход.\n\nСТОИМОСТЬ (2026–27)\nДля иностранцев: $680 за кредит. Год по триместрам (3 × 12 кредитов) около $24 500 плюс обязательные сборы около $2 300. Итого около $26 800.\n\nСТИПЕНДИИ\nУ университета есть стипендии для иностранцев, точные суммы на 2026–27 на сайте не указаны.\n\nПРОГРАММЫ\nПедагогика, криминология, бизнес, Computer Science, психология, переводчик жестового языка. Государственный университет в Монмуте, Орегон.",
       "founded": 1856,
       "students": "≈5 000",
       "site": "wou.edu"
     },
     "Whittier": {
-      "about": "Либеральный колледж у Лос-Анджелеса, alma mater Ричарда Никсона. Уникальная программа Liberal Education and America's Promise (LEAP); сильны бизнес, кино и право.",
+      "about": "Либеральный колледж у Лос-Анджелеса, alma mater Ричарда Никсона. Уникальная программа Liberal Education and America's Promise (LEAP); сильны бизнес, кино и право.\n\nСТОИМОСТЬ (2025–26)\nОбучение: $51 917 в год. Проживание и питание около $15 900.\n\nСТИПЕНДИИ\nJohn Greenleaf Whittier Scholarship: от $20 000 до $34 000 в год на 4 года, иностранцев рассматривают автоматически.\n\nПРОГРАММЫ\nБизнес, кинезиология, биология, психология, политология. Гуманитарный колледж в Уиттиере, район Лос-Анджелеса.",
       "founded": 1887,
       "students": "≈1 500",
       "site": "whittier.edu"
     },
     "Widener": {
-      "about": "Частный университет в Честере (Пенсильвания), в 15 минутах от Филадельфии и Делавэра. Аккредитованная юридическая школа; сильны инженерия, сестринское дело и бизнес.",
+      "about": "Частный университет в Честере (Пенсильвания), в 15 минутах от Филадельфии и Делавэра. Аккредитованная юридическая школа; сильны инженерия, сестринское дело и бизнес.\n\nСТОИМОСТЬ (2026–27)\nОбучение: $58 860 в год, сборы: $1 178, итого $60 038. Новым студентам разовый сбор $360.\n\nСТИПЕНДИИ\nPresidential Scholarship для иностранцев: от $25 000 в год ($100 000 за 4 года), рассматривают автоматически. #YouAreWelcomeHere: ещё $2 000 в год (3 места).\n\nПРОГРАММЫ\nИнженерия, сестринское дело, бизнес, физиотерапия, Computer Science, психология. Честер, Пенсильвания, рядом Филадельфия.",
       "founded": 1821,
       "students": "≈5 000",
       "site": "widener.edu"
     },
     "Wilson": {
-      "about": "Один из старейших женских либеральных колледжей США в Чемберсбурге, Пенсильвания. Среди первых принявший нетрадиционных студентов; сильны ветеринарные технологии и бизнес.",
+      "about": "Один из старейших женских либеральных колледжей США в Чемберсбурге, Пенсильвания. Среди первых принявший нетрадиционных студентов; сильны ветеринарные технологии и бизнес.\n\nСТОИМОСТЬ (2026–27)\nОбучение: $26 730 в год, сборы: $1 485, итого $28 215. С проживанием и питанием около $40 900.\n\nСТИПЕНДИИ\nПомощь для сильных иностранцев есть, суммы на сайте не указаны.\n\nПРОГРАММЫ\nВетеринарные технологии и зоотехния, сестринское дело, бизнес, биология, педагогика. Небольшой колледж в Чемберсберге, Пенсильвания.",
       "founded": 1869,
       "students": "≈1 000",
       "site": "wilson.edu"
@@ -4065,77 +4289,77 @@ window.EA_CONTENT_PUBLISHED = {
       "site": "colby-sawyer.edu"
     },
     "BridgewaterC": {
-      "about": "Братский либеральный колледж в долине Шенандоа, Вирджиния. Программа Outdoor Recreation and Tourism Management; сильны образование, бизнес и межкультурный диалог.",
+      "about": "Братский либеральный колледж в долине Шенандоа, Вирджиния. Программа Outdoor Recreation and Tourism Management; сильны образование, бизнес и межкультурный диалог.\n\nСТОИМОСТЬ (2026–27)\nКолледж сильно снизил цену: обучение $17 800 в год, сборы $1 160, итого $18 960. С проживанием и питанием около $34 800.\n\nСТИПЕНДИИ\nMerit-стипендии по GPA: $8 000 (от 4.0), $7 000 (3.74–3.99), $5 000 (3.22–3.73), $4 000 (ниже). Студентам по переводу: $2 500–4 500.\n\nПРОГРАММЫ\nБизнес, сестринское дело, биология, кинезиология, педагогика, психология. Бриджуотер, долина Шенандоа, Вирджиния.",
       "founded": 1880,
       "students": "≈1 900",
       "site": "bridgewater.edu"
     },
     "DakotaWes": {
-      "about": "Методистский университет в Митчелле, Южная Дакота. Небольшой и уютный; сильны спортивные науки, бизнес и сестринское дело; одни из самых низких цен на Среднем Западе.",
+      "about": "Методистский университет в Митчелле, Южная Дакота. Небольшой и уютный; сильны спортивные науки, бизнес и сестринское дело; одни из самых низких цен на Среднем Западе.\n\nСТОИМОСТЬ (2026–27)\nОбучение: $33 600 в год (12–16 кредитов в семестр), сборы около $1 500. С проживанием и питанием около $44 100.\n\nСТИПЕНДИИ\nПо словам университета, помощь получает каждый студент, в среднем $24 000 в год (стипендии, гранты и займы вместе). Отдельные суммы для иностранцев не указаны.\n\nПРОГРАММЫ\nСестринское дело, бизнес, педагогика, биология, спортивные науки. Методистский университет в Митчелле, Южная Дакота.",
       "founded": 1885,
       "students": "≈ 800",
       "site": "dwu.edu"
     },
     "CentralMeth": {
-      "about": "Методистский университет в Фэйете, Миссури. Один из самых доступных частных вузов США; сильны образование, бизнес и деловые коммуникации; атлетические стипендии.",
+      "about": "Методистский университет в Фэйете, Миссури. Один из самых доступных частных вузов США; сильны образование, бизнес и деловые коммуникации; атлетические стипендии.\n\nСТОИМОСТЬ (2026–27)\nОбучение: $29 530 в год, сборы: $790, итого $30 320 (кампус в Фэйете).\n\nСТИПЕНДИИ\nСуммы для иностранцев на сайте не указаны.\n\nПРОГРАММЫ\nСестринское дело, бизнес, педагогика, биология, спортивные науки, музыка. Методистский университет в Фэйете, Миссури.",
       "founded": 1854,
       "students": "≈1 200",
       "site": "centralmethodist.edu"
     },
     "AuburnMont": {
-      "about": "Кампус Auburn University в столице Алабамы — Монтгомери. Доступные цены государственного вуза при дипломе бренда Auburn; сильны бизнес, юриспруденция и образование.",
+      "about": "Кампус Auburn University в столице Алабамы — Монтгомери. Доступные цены государственного вуза при дипломе бренда Auburn; сильны бизнес, юриспруденция и образование.\n\nСТОИМОСТЬ\nДля иностранцев на бакалавриате: $884 за кредит. За год (30 кредитов) с обязательными сборами около $28 100.\n\nСТИПЕНДИИ\nПо данным университета, студенты получают в среднем $7 375 в год грантов и стипендий. Отдельные суммы для иностранцев не указаны.\n\nПРОГРАММЫ\nБизнес, сестринское дело, Computer Science и кибербезопасность, педагогика, психология. Государственный университет в Монтгомери, Алабама.",
       "founded": 1967,
       "students": "≈5 000",
       "site": "aum.edu"
     },
     "Brescia": {
-      "about": "Маленький католический университет в Оуэнсборо, Кентукки. Один из самых дешёвых частных вузов США; сильны психология, социальная работа и образование.",
+      "about": "Маленький католический университет в Оуэнсборо, Кентукки. Один из самых дешёвых частных вузов США; сильны психология, социальная работа и образование.\n\nСТОИМОСТЬ (2026–27)\nОбучение на очном бакалавриате: $32 500 в год. Проживание от $11 760 в год.\n\nСТИПЕНДИИ\nСуммы для иностранцев на сайте не указаны.\n\nПРОГРАММЫ\nБизнес, сестринское дело и лабораторная медицина, социальная работа, педагогика, ассистент врача (магистратура). Католический университет в Оуэнсборо, Кентукки.",
       "founded": 1950,
       "students": "≈1 500",
       "site": "brescia.edu"
     },
     "DeAnza": {
-      "about": "Один из лучших community colleges США — в Купертино, родном городе Apple. Лидер Калифорнии по числу переводов в университеты UC, включая Беркли и UCLA.",
+      "about": "Один из лучших community colleges США — в Купертино, родном городе Apple. Лидер Калифорнии по числу переводов в университеты UC, включая Беркли и UCLA.\n\nСТОИМОСТЬ (2026–27)\nДля иностранцев: $284 за юнит. Год из 3 четвертей по 12 юнитов: обучение $10 224, сборы около $1 665. Полный бюджет с проживанием и страховкой около $26 200.\n\nСТИПЕНДИИ\nОтдельных стипендий для новых иностранцев нет.\n\nПРОГРАММЫ\nДвухлетние программы (associate degree) с переводом в UC и CSU: Computer Science, бизнес, инженерия, биология, медиа. Купертино, Кремниевая долина.",
       "founded": 1967,
       "site": "deanza.edu"
     },
     "GreenRiver": {
-      "about": "Колледж под Сиэтлом, один из самых дружелюбных к иностранным студентам в США. Отработанная схема перевода в университеты после двух лет учёбы.",
+      "about": "Колледж под Сиэтлом, один из самых дружелюбных к иностранным студентам в США. Отработанная схема перевода в университеты после двух лет учёбы.\n\nСТОИМОСТЬ\nДля иностранцев: обучение $12 330 в год (3 четверти по $4 110), плюс сборы и страховка около $1 250. Полный бюджет с проживанием около $23 500. Прикладной бакалавриат (BAS): $7 545 за четверть.\n\nСТИПЕНДИИ\nОтдельных стипендий для новых иностранцев нет.\n\nПРОГРАММЫ\nAssociate degree с переводом в университеты Вашингтона (UW, WSU), прикладные бакалавриаты (IT, бизнес), программа для старшеклассников. Оберн, рядом Сиэтл.",
       "founded": 1965,
       "site": "greenriver.edu"
     },
     "SCC": {
-      "about": "Колледж в самом центре Сиэтла на Капитолийском холме. Удобный старт для маршрута 2+2 и программ английского; город — штаб-квартира Amazon, Boeing и Starbucks.",
+      "about": "Колледж в самом центре Сиэтла на Капитолийском холме. Удобный старт для маршрута 2+2 и программ английского; город — штаб-квартира Amazon, Boeing и Starbucks.\n\nСТОИМОСТЬ (осень 2026 – лето 2027)\nДля иностранцев: обучение около $3 900 за четверть, $11 700 в год (3 четверти). Сборы оплачиваются отдельно. Полный бюджет с проживанием и страховкой около $28 500.\n\nСТИПЕНДИИ\nЕсть стипендии фонда Seattle Colleges Foundation (подача на 2027–28), суммы зависят от конкурса.\n\nПРОГРАММЫ\nAssociate degree с переводом в University of Washington и другие вузы, прикладные бакалавриаты (IT, бизнес), дизайн и медиа. Центр Сиэтла, район Capitol Hill.",
       "founded": 1966,
       "site": "seattlecentral.edu"
     },
     "SMC": {
-      "about": "Колледж №1 в США по числу переводов в UCLA и Университет Южной Калифорнии. Кампус в 15 минутах от океана; сильны кино, дизайн и бизнес.",
+      "about": "Колледж №1 в США по числу переводов в UCLA и Университет Южной Калифорнии. Кампус в 15 минутах от океана; сильны кино, дизайн и бизнес.\n\nСТОИМОСТЬ (2026–27)\nДля иностранцев: $486 за юнит. За 2 семестра по 12 юнитов: $11 664, плюс сборы около $1 064. Полный бюджет с проживанием и страховкой около $34 000.\n\nСТИПЕНДИИ\nОтдельных стипендий для новых иностранцев нет.\n\nПРОГРАММЫ\nЛидер по переводам в UCLA и другие кампусы University of California. Бизнес, Computer Science, дизайн и медиа, психология. Санта-Моника, Лос-Анджелес.",
       "founded": 1929,
       "site": "smc.edu"
     },
     "LACC": {
-      "about": "Исторический городской колледж Лос-Анджелеса в районе Голливуда. Доступный вход в калифорнийскую систему высшего образования; известная театральная школа.",
+      "about": "Исторический городской колледж Лос-Анджелеса в районе Голливуда. Доступный вход в калифорнийскую систему высшего образования; известная театральная школа.\n\nСТОИМОСТЬ (2026–27)\nДля иностранцев: обучение и регистрационный сбор $5 316 за семестр (12 юнитов), $10 632 в год. Страховка около $1 700 в год. Подтверждение средств на визу: около $24 000.\n\nСТИПЕНДИИ\nОтдельных стипендий для новых иностранцев нет.\n\nПРОГРАММЫ\nAssociate degree с переводом в UC и CSU: бизнес, Computer Science, кино и театр, сестринское дело. Голливуд, Лос-Анджелес.",
       "founded": 1929,
       "site": "lacitycollege.edu"
     },
     "CCC": {
-      "about": "Сеть из семи городских колледжей Чикаго — один из крупнейших community college округов США. Низкая стоимость и переводные соглашения с университетами Иллинойса.",
+      "about": "Сеть из семи городских колледжей Чикаго — один из крупнейших community college округов США. Низкая стоимость и переводные соглашения с университетами Иллинойса.\n\nСТОИМОСТЬ\nДля иностранцев: $538 за кредитный час. За 2 семестра по 12 кредитов около $12 900, плюс сборы и страховка.\n\nСТИПЕНДИИ\nОтдельных стипендий для новых иностранцев нет.\n\nПРОГРАММЫ\nСеть из 7 муниципальных колледжей Чикаго. Associate degree с переводом в университеты Иллинойса: бизнес, IT, инженерия, здравоохранение.",
       "founded": 1911,
       "site": "ccc.edu"
     },
     "LWIT": {
-      "about": "Технологический институт в Кёркленде, пригороде Сиэтла рядом с офисами Google и Microsoft. Прикладные IT-программы и прикладной бакалавриат.",
+      "about": "Технологический институт в Кёркленде, пригороде Сиэтла рядом с офисами Google и Microsoft. Прикладные IT-программы и прикладной бакалавриат.\n\nСТОИМОСТЬ (2026–27)\nДля иностранцев, программы associate degree: обучение $11 643 в год, сборы $2 419, итого $14 062. Прикладной бакалавриат: обучение $22 487 в год плюс сборы. Полный бюджет с проживанием около $27 500 (associate) и $38 400 (бакалавриат).\n\nСТИПЕНДИИ\nОтдельных стипендий для новых иностранцев нет.\n\nПРОГРАММЫ\nТехнический колледж: Computer Science и разработка ПО, кибербезопасность, инженерные технологии, дизайн, здравоохранение. Кёркленд, рядом Сиэтл и штаб-квартиры Microsoft.",
       "founded": 1949,
       "site": "lwtech.edu"
     },
     "CCSF": {
-      "about": "Главный городской колледж Сан-Франциско. Огромный выбор программ и налаженный перевод в университеты Калифорнии после двух лет.",
+      "about": "Главный городской колледж Сан-Франциско. Огромный выбор программ и налаженный перевод в университеты Калифорнии после двух лет.\n\nСТОИМОСТЬ\nДля иностранцев: $409 за юнит плюс $46 за юнит регистрационного сбора. За семестр (12 юнитов) около $5 500, за год около $11 000. Страховка обязательна, около $1 500 за семестр. На визу нужно показать $32 000.\n\nСТИПЕНДИИ\nОтдельных стипендий для новых иностранцев нет.\n\nПРОГРАММЫ\nAssociate degree с переводом в UC и CSU: бизнес, Computer Science, инженерия, кулинария, медиа. Крупнейший колледж Сан-Франциско.",
       "founded": 1935,
       "site": "ccsf.edu"
     },
     "CSI": {
-      "about": "Карьерная школа в Чикаго с короткими практическими IT- и бизнес-программами. Быстрый и недорогой способ получить американский сертификат и опыт.",
+      "about": "Карьерная школа в Чикаго с короткими практическими IT- и бизнес-программами. Быстрый и недорогой способ получить американский сертификат и опыт.\n\nСТОИМОСТЬ (зима 2027)\nОбучение около $1 400–1 950 за четверть плюс материалы $140–250. Сертификатные программы стоят от $6 160 до $8 800 за всю программу.\n\nСТИПЕНДИИ\nОтдельных стипендий для иностранцев нет.\n\nПРОГРАММЫ\nЧастный профессиональный институт, не университет: сертификатные программы по бизнесу, IT (CompTIA, Microsoft), медицинскому биллингу, английскому (ESL). Кампусы в Чикаго и Массачусетсе.",
       "founded": 1989,
       "site": "csinow.edu"
     },
@@ -4296,14 +4520,62 @@ window.EA_CONTENT_PUBLISHED = {
       "students": "≈6 350",
       "site": "ue-germany.com"
     },
+    "UE of Europe · ИТ": {
+      "about": "Частный государственно признанный университет прикладных наук с кампусами в Берлине, Гамбурге, Изерлоне и Потсдаме (UE Innovation Hub), а также в Дубае. Входит в группу Global University Systems. По данным вуза, 93% выпускников находят работу в течение 12 месяцев. Здесь собраны программы направления «IT и технологии», обучение на английском. Остальные программы есть в основной карточке вуза.\n\nСТОИМОСТЬ ОБУЧЕНИЯ\nБакалавриат: €13 325 в год.\nМагистратура, вся программа: 60 ECTS €14 250, 90 ECTS €19 248, 120 ECTS €25 100.\nMBA, вся программа: 60 ECTS €14 825, 90 ECTS €19 824.\n\nСКИДКИ НА БАКАЛАВРИАТ ПО СРЕДНЕМУ БАЛЛУ АТТЕСТАТА\nВыше 90%: скидка 50% каждый год, к оплате €6 662,50 в год, €19 987,50 за 3 года.\n70–89%: скидка 30%, 35% и 40% по годам, €25 983,75 за 3 года.\n50–69%: скидка 15%, 20% и 25% по годам, €31 980 за 3 года.\n\nСКИДКИ НА МАГИСТРАТУРУ И MBA: 20%, 30% или 35%\nМагистратура со скидкой 35%: 60 ECTS €9 262,50, 90 ECTS €12 511,20, 120 ECTS €16 315 за всю программу.\nMBA со скидкой 35%: 60 ECTS €9 636,25, 90 ECTS €12 885,60 за всю программу.\n\nСТИПЕНДИИ\nWomen in Tech: от 20% до 100% для девушек на технических программах. Cultural Diversity: 50% на первый год, 5 мест в семестр. Digital Pioneers: до €1 000 на программах в Потсдаме. Скидка 35% для братьев, сестёр и супругов студентов. Скидки и стипендии не суммируются, подать на стипендию нужно до подписания договора.\n\nIT И ТЕХНОЛОГИИ (на английском)\nБакалавриат: Software Engineering (также дуальный формат), Digital Business & Data Science, Digital Media & Marketing, UX/UI Design.\nМагистратура: Data Science, Software Engineering, DevOps, Robotics Engineering, IoT Devices and Smart Services, Smart Mobility, Digital Transformations.\nMBA: Digital Technology.\nКампусы: Потсдам, часть программ в Гамбурге и Берлине.\n\nСРОКИ ОБУЧЕНИЯ\nБакалавриат 3 года. Магистратура 1, 1,5 или 2 года (60, 90 или 120 ECTS). MBA 1 или 1,5 года.\n\nFOUNDATION (Studienkolleg, Изерлон)\nКурсы W (экономика) и T (технические специальности), язык английский и немецкий. Нужны английский от B1 и немецкий от A2. Стоимость: 9 месяцев €12 500, 12 месяцев €14 600.\n\nПОСТУПЛЕНИЕ\nБакалавриат: аттестат, резюме, паспорт, мотивационное письмо от 500 слов, вступительный тест, IELTS 5.5, TOEFL iBT 60 или Duolingo 100.\nМагистратура: диплом бакалавра, IELTS 6.0, TOEFL iBT 72 или Duolingo 105. Для MBA также нужен минимум 1 год опыта работы.\nДля творческих программ, как правило, нужно портфолио.\nСеместры начинаются в марте и сентябре, на части программ есть дополнительные наборы. Депозит для студентов не из ЕС: €3 000, засчитывается в стоимость обучения.",
+      "founded": 2000,
+      "students": "≈6 350",
+      "site": "ue-germany.com"
+    },
+    "UE of Europe · Дизайн": {
+      "about": "Частный государственно признанный университет прикладных наук с кампусами в Берлине, Гамбурге, Изерлоне и Потсдаме (UE Innovation Hub), а также в Дубае. Входит в группу Global University Systems. По данным вуза, 93% выпускников находят работу в течение 12 месяцев. Здесь собраны программы направления «Дизайн и искусство», обучение на английском. Остальные программы есть в основной карточке вуза.\n\nСТОИМОСТЬ ОБУЧЕНИЯ\nБакалавриат: €13 325 в год.\nМагистратура, вся программа: 60 ECTS €14 250, 90 ECTS €19 248, 120 ECTS €25 100.\nMBA, вся программа: 60 ECTS €14 825, 90 ECTS €19 824.\n\nСКИДКИ НА БАКАЛАВРИАТ ПО СРЕДНЕМУ БАЛЛУ АТТЕСТАТА\nВыше 90%: скидка 50% каждый год, к оплате €6 662,50 в год, €19 987,50 за 3 года.\n70–89%: скидка 30%, 35% и 40% по годам, €25 983,75 за 3 года.\n50–69%: скидка 15%, 20% и 25% по годам, €31 980 за 3 года.\n\nСКИДКИ НА МАГИСТРАТУРУ И MBA: 20%, 30% или 35%\nМагистратура со скидкой 35%: 60 ECTS €9 262,50, 90 ECTS €12 511,20, 120 ECTS €16 315 за всю программу.\nMBA со скидкой 35%: 60 ECTS €9 636,25, 90 ECTS €12 885,60 за всю программу.\n\nСТИПЕНДИИ\nWomen in Tech: от 20% до 100% для девушек на технических программах. Cultural Diversity: 50% на первый год, 5 мест в семестр. Digital Pioneers: до €1 000 на программах в Потсдаме. Скидка 35% для братьев, сестёр и супругов студентов. Скидки и стипендии не суммируются, подать на стипендию нужно до подписания договора.\n\nДИЗАЙН И ИСКУССТВО (на английском)\nБакалавриат: Game Design, Communication Design, Film & Motion Design, Illustration, Photography & New Media, Design & Management Studies, Visual Communication.\nМагистратура: Communication Design, New Media Design, Photography, Design Leadership, Digital Content Creation, Generative Design & AI, Innovation Design Management, Visual & Experience Design.\nКампусы: Берлин, Гамбург, Потсдам.\n\nСРОКИ ОБУЧЕНИЯ\nБакалавриат 3 года. Магистратура 1, 1,5 или 2 года (60, 90 или 120 ECTS). MBA 1 или 1,5 года.\n\nFOUNDATION (Studienkolleg, Изерлон)\nКурсы W (экономика) и T (технические специальности), язык английский и немецкий. Нужны английский от B1 и немецкий от A2. Стоимость: 9 месяцев €12 500, 12 месяцев €14 600.\n\nПОСТУПЛЕНИЕ\nБакалавриат: аттестат, резюме, паспорт, мотивационное письмо от 500 слов, вступительный тест, IELTS 5.5, TOEFL iBT 60 или Duolingo 100.\nМагистратура: диплом бакалавра, IELTS 6.0, TOEFL iBT 72 или Duolingo 105. Для MBA также нужен минимум 1 год опыта работы.\nДля творческих программ, как правило, нужно портфолио.\nСеместры начинаются в марте и сентябре, на части программ есть дополнительные наборы. Депозит для студентов не из ЕС: €3 000, засчитывается в стоимость обучения.",
+      "founded": 2000,
+      "students": "≈6 350",
+      "site": "ue-germany.com"
+    },
+    "UE of Europe · Здоровье": {
+      "about": "Частный государственно признанный университет прикладных наук с кампусами в Берлине, Гамбурге, Изерлоне и Потсдаме (UE Innovation Hub), а также в Дубае. Входит в группу Global University Systems. По данным вуза, 93% выпускников находят работу в течение 12 месяцев. Здесь собраны программы направления «Психология и здоровье», обучение на английском. Остальные программы есть в основной карточке вуза.\n\nСТОИМОСТЬ ОБУЧЕНИЯ\nБакалавриат: €13 325 в год.\nМагистратура, вся программа: 60 ECTS €14 250, 90 ECTS €19 248, 120 ECTS €25 100.\nMBA, вся программа: 60 ECTS €14 825, 90 ECTS €19 824.\n\nСКИДКИ НА БАКАЛАВРИАТ ПО СРЕДНЕМУ БАЛЛУ АТТЕСТАТА\nВыше 90%: скидка 50% каждый год, к оплате €6 662,50 в год, €19 987,50 за 3 года.\n70–89%: скидка 30%, 35% и 40% по годам, €25 983,75 за 3 года.\n50–69%: скидка 15%, 20% и 25% по годам, €31 980 за 3 года.\n\nСКИДКИ НА МАГИСТРАТУРУ И MBA: 20%, 30% или 35%\nМагистратура со скидкой 35%: 60 ECTS €9 262,50, 90 ECTS €12 511,20, 120 ECTS €16 315 за всю программу.\nMBA со скидкой 35%: 60 ECTS €9 636,25, 90 ECTS €12 885,60 за всю программу.\n\nСТИПЕНДИИ\nWomen in Tech: от 20% до 100% для девушек на технических программах. Cultural Diversity: 50% на первый год, 5 мест в семестр. Digital Pioneers: до €1 000 на программах в Потсдаме. Скидка 35% для братьев, сестёр и супругов студентов. Скидки и стипендии не суммируются, подать на стипендию нужно до подписания договора.\n\nПСИХОЛОГИЯ И ЗДОРОВЬЕ (на английском)\nБакалавриат: Psychology и Business Psychology (на английском в Берлине), Applied Psychology, Applied Business Psychology, Health Management.\nМагистратура: Psychology (Coaching & Counseling), International Public Health Management, Prevention & Therapy Management.\nMBA: Digital Health Transformation, Health Service Management, Health and Safety Leadership.\nКампусы: Берлин, Гамбург, Изерлон.\n\nСРОКИ ОБУЧЕНИЯ\nБакалавриат 3 года. Магистратура 1, 1,5 или 2 года (60, 90 или 120 ECTS). MBA 1 или 1,5 года.\n\nFOUNDATION (Studienkolleg, Изерлон)\nКурсы W (экономика) и T (технические специальности), язык английский и немецкий. Нужны английский от B1 и немецкий от A2. Стоимость: 9 месяцев €12 500, 12 месяцев €14 600.\n\nПОСТУПЛЕНИЕ\nБакалавриат: аттестат, резюме, паспорт, мотивационное письмо от 500 слов, вступительный тест, IELTS 5.5, TOEFL iBT 60 или Duolingo 100.\nМагистратура: диплом бакалавра, IELTS 6.0, TOEFL iBT 72 или Duolingo 105. Для MBA также нужен минимум 1 год опыта работы.\nДля творческих программ, как правило, нужно портфолио.\nСеместры начинаются в марте и сентябре, на части программ есть дополнительные наборы. Депозит для студентов не из ЕС: €3 000, засчитывается в стоимость обучения.",
+      "founded": 2000,
+      "students": "≈6 350",
+      "site": "ue-germany.com"
+    },
+    "UE of Europe · Инженерия": {
+      "about": "Частный государственно признанный университет прикладных наук с кампусами в Берлине, Гамбурге, Изерлоне и Потсдаме (UE Innovation Hub), а также в Дубае. Входит в группу Global University Systems. По данным вуза, 93% выпускников находят работу в течение 12 месяцев. Здесь собраны программы направления «Инженерия», обучение на английском. Остальные программы есть в основной карточке вуза.\n\nСТОИМОСТЬ ОБУЧЕНИЯ\nМагистратура, вся программа: 60 ECTS €14 250, 90 ECTS €19 248, 120 ECTS €25 100.\n\nСКИДКИ НА МАГИСТРАТУРУ: 20%, 30% или 35%\nМагистратура со скидкой 35%: 60 ECTS €9 262,50, 90 ECTS €12 511,20, 120 ECTS €16 315 за всю программу.\n\nСТИПЕНДИИ\nWomen in Tech: от 20% до 100% для девушек на технических программах. Cultural Diversity: 50% на первый год, 5 мест в семестр. Digital Pioneers: до €1 000 на программах в Потсдаме. Скидка 35% для братьев, сестёр и супругов студентов. Скидки и стипендии не суммируются, подать на стипендию нужно до подписания договора.\n\nИНЖЕНЕРИЯ (на английском)\nМагистратура: Robotics Engineering, IoT Devices and Smart Services, Smart Mobility.\nКампус: Потсдам (UE Innovation Hub).\n\nСРОКИ ОБУЧЕНИЯ\nМагистратура 1, 1,5 или 2 года (60, 90 или 120 ECTS).\n\nПОСТУПЛЕНИЕ\nМагистратура: диплом бакалавра, IELTS 6.0, TOEFL iBT 72 или Duolingo 105.\nДля творческих программ, как правило, нужно портфолио.\nСеместры начинаются в марте и сентябре, на части программ есть дополнительные наборы. Депозит для студентов не из ЕС: €3 000, засчитывается в стоимость обучения.",
+      "founded": 2000,
+      "students": "≈6 350",
+      "site": "ue-germany.com"
+    },
     "Gisma": {
       "about": "Частный государственно признанный университет прикладных наук с кампусами в Потсдаме и Берлине. Входит в группу Global University Systems. Более 2 000 студентов, студенты и преподаватели из 95+ стран, 40+ компаний-партнёров, среди них SAP, Deloitte и Mercedes-Benz. Программа Global MBA аккредитована AMBA. 3 направления на английском: IT и инженерия, бизнес и менеджмент, международные отношения.\n\nСТОИМОСТЬ ОБУЧЕНИЯ\nБакалавриат: €13 825 в год.\nМагистратура, вся программа: 60 ECTS €16 250, 90 ECTS €19 200, 120 ECTS €25 100.\nGlobal MBA, вся программа: €22 500.\nFoundation или Pre-Master: €6 920.\nPre-Master + магистратура: 60 ECTS €22 450, 90 ECTS €24 500.\n\nСТИПЕНДИИ И СКИДКИ\nWomen in Tech: каждый год 4 стипендии на 100% и 12 на 50% для девушек на магистратуре Data Science, AI and Digital Business и Computer Science.\nThink Digital: €1 000 на первый год цифровых программ в кампусе Потсдама.\nСкидка 35% для братьев, сестёр и супругов студентов, с другими предложениями не суммируется.\n\nIT И ИНЖЕНЕРИЯ (на английском)\nБакалавриат: Computer Science, Software Engineering (BEng), Data Science, AI and Digital Business.\nМагистратура: Computer Science (MEng), Data Science, AI and Digital Business, Digital Transformation Leadership.\n\nБИЗНЕС И МЕНЕДЖМЕНТ (на английском)\nБакалавриат: Business Management, а также со специализациями Entrepreneurship, Finance, Human Resources, Logistics и Marketing; International Business Management, International Business Management Double Degree.\nМагистратура: Business Management, а также со специализациями Cybersecurity, Finance, Human Resources и Marketing; International Business Management, International Business Management Double Degree, Project Management, Creative Entrepreneurship, Social Media and Influencer Marketing.\nMBA: Global MBA (Потсдам, гибридный формат).\n\nМЕЖДУНАРОДНЫЕ ОТНОШЕНИЯ (на английском)\nБакалавриат: International Relations (Берлин).\n\nСРОКИ ОБУЧЕНИЯ\nБакалавриат 3 года. Магистратура 1, 1,5 или 2 года (60, 90 или 120 ECTS). Global MBA 1 год.\n\nПОДГОТОВИТЕЛЬНЫЕ ПРОГРАММЫ (6 месяцев)\nFoundation перед бакалавриатом и Pre-Master перед магистратурой.\n\nПОСТУПЛЕНИЕ\nБакалавриат: аттестат, дающий право на поступление в вуз, IELTS 6.0 (не ниже 5.5 за каждую часть) и вступительный тест для иностранных студентов.\nМагистратура: профильный диплом бакалавра и IELTS 6.0 (не ниже 5.5 за каждую часть).\nGlobal MBA: диплом бакалавра, минимум 3 года опыта работы, IELTS 6.5 (не ниже 6.0 за каждую часть), интервью и рекомендация с работы.\nFoundation: аттестат и IELTS 5.5.\nВместо IELTS принимают TOEFL iBT, Pearson PTE или Duolingo с эквивалентным баллом, также можно бесплатно сдать тест Gisma.\nНаборы: январь, апрель, июль и октябрь. Депозит от €2 500, для некоторых стран €3 000 или оплата полного года. На визу стоит закладывать 2–3 месяца.",
       "founded": 1999,
       "students": "≈2 150",
       "site": "gisma.com"
     },
+    "Gisma · ИТ": {
+      "about": "Частный государственно признанный университет прикладных наук с кампусами в Потсдаме и Берлине. Входит в группу Global University Systems. Более 2 000 студентов, студенты и преподаватели из 95+ стран, 40+ компаний-партнёров, среди них SAP, Deloitte и Mercedes-Benz. Программа Global MBA аккредитована AMBA. Здесь собраны программы направления «IT и инженерия», обучение на английском. Остальные программы есть в основной карточке вуза.\n\nСТОИМОСТЬ ОБУЧЕНИЯ\nБакалавриат: €13 825 в год.\nМагистратура, вся программа: 60 ECTS €16 250, 90 ECTS €19 200, 120 ECTS €25 100.\nGlobal MBA, вся программа: €22 500.\nFoundation или Pre-Master: €6 920.\nPre-Master + магистратура: 60 ECTS €22 450, 90 ECTS €24 500.\n\nСТИПЕНДИИ И СКИДКИ\nWomen in Tech: каждый год 4 стипендии на 100% и 12 на 50% для девушек на магистратуре Data Science, AI and Digital Business и Computer Science.\nThink Digital: €1 000 на первый год цифровых программ в кампусе Потсдама.\nСкидка 35% для братьев, сестёр и супругов студентов, с другими предложениями не суммируется.\n\nIT И ИНЖЕНЕРИЯ (на английском)\nБакалавриат: Computer Science, Software Engineering (BEng), Data Science, AI and Digital Business.\nМагистратура: Computer Science (MEng), Data Science, AI and Digital Business, Digital Transformation Leadership.\n\nСРОКИ ОБУЧЕНИЯ\nБакалавриат 3 года. Магистратура 1, 1,5 или 2 года (60, 90 или 120 ECTS). Global MBA 1 год.\n\nПОДГОТОВИТЕЛЬНЫЕ ПРОГРАММЫ (6 месяцев)\nFoundation перед бакалавриатом и Pre-Master перед магистратурой.\n\nПОСТУПЛЕНИЕ\nБакалавриат: аттестат, дающий право на поступление в вуз, IELTS 6.0 (не ниже 5.5 за каждую часть) и вступительный тест для иностранных студентов.\nМагистратура: профильный диплом бакалавра и IELTS 6.0 (не ниже 5.5 за каждую часть).\nGlobal MBA: диплом бакалавра, минимум 3 года опыта работы, IELTS 6.5 (не ниже 6.0 за каждую часть), интервью и рекомендация с работы.\nFoundation: аттестат и IELTS 5.5.\nВместо IELTS принимают TOEFL iBT, Pearson PTE или Duolingo с эквивалентным баллом, также можно бесплатно сдать тест Gisma.\nНаборы: январь, апрель, июль и октябрь. Депозит от €2 500, для некоторых стран €3 000 или оплата полного года. На визу стоит закладывать 2–3 месяца.",
+      "founded": 1999,
+      "students": "≈2 150",
+      "site": "gisma.com"
+    },
     "CU": {
       "about": "Частный англоязычный университет в Бремене, №1 среди частных вузов Германии. На кампусе 4 жилых колледжа, более 2 200 студентов из 120+ стран и 36 вузов-партнёров для обмена в 5-м семестре. В рейтинге THE 2027 вуз занимает 376–400 место в мире. 3 факультета, все программы на английском: IT и инженерия, естественные науки, бизнес и социальные науки.\n\nСТОИМОСТЬ\nБакалавриат и магистратура: €23 850 в год. Проживание на кампусе: от €3 780 за 9 месяцев. Питание: €5 250 в год. Разовый регистрационный сбор для граждан не из ЕС: €940.\n\nСТИПЕНДИИ НА БАКАЛАВРИАТ\nАкадемическая стипендия до €11 000 в год по среднему баллу аттестата. Отдельная заявка не нужна, сумму сообщают сразу после зачисления.\n\nСТИПЕНДИИ НА МАГИСТРАТУРУ (на весь срок обучения, по GPA бакалавриата)\nA+ (от 95%): €11 000 в год\nA (от 90%): €9 000 в год\nA−, B+, B (от 75%): €7 000 в год\nB−, C+ (от 65%): €5 000 в год\n\nОТСРОЧКА ОПЛАТЫ ДЛЯ МАГИСТРАТУРЫ (Tuition Deferral)\nA+: до €6 000 в год. A, A−, B+: до €4 000 в год. B и ниже: до €2 000 в год.\nОтсроченную сумму выплачивают после выпуска как процент от дохода, когда он достигнет установленного минимума.\nПример: с GPA A+ после стипендии остаётся €12 850 в год, а с отсрочкой сейчас нужно платить €6 850 в год.\n\nФАКУЛЬТЕТ IT И ИНЖЕНЕРИИ (School of Computer Science & Engineering)\nБакалавриат: Computer Science, Computer Science (Cybersecurity), Artificial Intelligence, Software, Data and Technology, Computer and Information Technology, Electrical and Computer Engineering, Robotics and Intelligent Systems, Applied Computer Science (онлайн).\nМагистратура: Computer Science and Software Engineering, Computer Science and Engineering, Advanced Software Technology, Data Engineering.\n\nФАКУЛЬТЕТ ЕСТЕСТВЕННЫХ НАУК (School of Science)\nБакалавриат: Biochemistry and Cell Biology, Chemistry and Biotechnology, Medicinal Chemistry and Chemical Biology, Earth Sciences and Sustainability, Mathematics, Modeling and Data Analytics, Physics and Data Science.\nМагистратура: Advanced Materials, Quantitative Life Science, Quantum Science and Information.\n\nФАКУЛЬТЕТ БИЗНЕСА И СОЦИАЛЬНЫХ НАУК (School of Business, Social & Decision Sciences)\nБакалавриат: International Business Administration, Global Economics and Management, Industrial Engineering and Management, Management, Decisions and Data Analytics, Management Information Systems, Integrated Social and Cognitive Psychology, International Relations: Politics and History.\nМагистратура: Data Science for Society and Business, Supply Chain Management.\n\nСРОКИ И MBA\nБакалавриат 3 года. MBA 1 год или 2 года.\n\nПОДГОТОВИТЕЛЬНЫЕ ПРОГРАММЫ\nInternational Foundation Year (английский от B1) и English Foundation Year (от A2): 1 год, €13 000, после успешного окончания гарантировано зачисление в Constructor University. Также есть Gateway Year и Pre-Bachelor Semester (€6 000).\n\nДЕДЛАЙНЫ НА ОСЕНЬ 2027\nEarly Action: до 1 февраля 2027. Далее приём идёт до 31 июля 2027, но студентам, которым нужна виза, лучше подаваться раньше.",
+      "founded": 2001,
+      "students": "≈2 200",
+      "site": "constructor.university"
+    },
+    "CU · Бизнес": {
+      "about": "Частный англоязычный университет в Бремене, №1 среди частных вузов Германии. На кампусе 4 жилых колледжа, более 2 200 студентов из 120+ стран и 36 вузов-партнёров для обмена в 5-м семестре. В рейтинге THE 2027 вуз занимает 376–400 место в мире. Здесь собраны программы направления «Бизнес и социальные науки», обучение на английском. Остальные программы есть в основной карточке вуза.\n\nСТОИМОСТЬ\nБакалавриат и магистратура: €23 850 в год. Проживание на кампусе: от €3 780 за 9 месяцев. Питание: €5 250 в год. Разовый регистрационный сбор для граждан не из ЕС: €940.\n\nСТИПЕНДИИ НА БАКАЛАВРИАТ\nАкадемическая стипендия до €11 000 в год по среднему баллу аттестата. Отдельная заявка не нужна, сумму сообщают сразу после зачисления.\n\nСТИПЕНДИИ НА МАГИСТРАТУРУ (на весь срок обучения, по GPA бакалавриата)\nA+ (от 95%): €11 000 в год\nA (от 90%): €9 000 в год\nA−, B+, B (от 75%): €7 000 в год\nB−, C+ (от 65%): €5 000 в год\n\nОТСРОЧКА ОПЛАТЫ ДЛЯ МАГИСТРАТУРЫ (Tuition Deferral)\nA+: до €6 000 в год. A, A−, B+: до €4 000 в год. B и ниже: до €2 000 в год.\nОтсроченную сумму выплачивают после выпуска как процент от дохода, когда он достигнет установленного минимума.\nПример: с GPA A+ после стипендии остаётся €12 850 в год, а с отсрочкой сейчас нужно платить €6 850 в год.\n\nФАКУЛЬТЕТ БИЗНЕСА И СОЦИАЛЬНЫХ НАУК (School of Business, Social & Decision Sciences)\nБакалавриат: International Business Administration, Global Economics and Management, Industrial Engineering and Management, Management, Decisions and Data Analytics, Management Information Systems, Integrated Social and Cognitive Psychology, International Relations: Politics and History.\nМагистратура: Data Science for Society and Business, Supply Chain Management.\n\nСРОКИ И MBA\nБакалавриат 3 года. MBA 1 год или 2 года.\n\nПОДГОТОВИТЕЛЬНЫЕ ПРОГРАММЫ\nInternational Foundation Year (английский от B1) и English Foundation Year (от A2): 1 год, €13 000, после успешного окончания гарантировано зачисление в Constructor University. Также есть Gateway Year и Pre-Bachelor Semester (€6 000).\n\nДЕДЛАЙНЫ НА ОСЕНЬ 2027\nEarly Action: до 1 февраля 2027. Далее приём идёт до 31 июля 2027, но студентам, которым нужна виза, лучше подаваться раньше.",
+      "founded": 2001,
+      "students": "≈2 200",
+      "site": "constructor.university"
+    },
+    "CU · Инженерия": {
+      "about": "Частный англоязычный университет в Бремене, №1 среди частных вузов Германии. На кампусе 4 жилых колледжа, более 2 200 студентов из 120+ стран и 36 вузов-партнёров для обмена в 5-м семестре. В рейтинге THE 2027 вуз занимает 376–400 место в мире. Здесь собраны программы направления «Инженерия», обучение на английском. Остальные программы есть в основной карточке вуза.\n\nСТОИМОСТЬ\nБакалавриат и магистратура: €23 850 в год. Проживание на кампусе: от €3 780 за 9 месяцев. Питание: €5 250 в год. Разовый регистрационный сбор для граждан не из ЕС: €940.\n\nСТИПЕНДИИ НА БАКАЛАВРИАТ\nАкадемическая стипендия до €11 000 в год по среднему баллу аттестата. Отдельная заявка не нужна, сумму сообщают сразу после зачисления.\n\nСТИПЕНДИИ НА МАГИСТРАТУРУ (на весь срок обучения, по GPA бакалавриата)\nA+ (от 95%): €11 000 в год\nA (от 90%): €9 000 в год\nA−, B+, B (от 75%): €7 000 в год\nB−, C+ (от 65%): €5 000 в год\n\nОТСРОЧКА ОПЛАТЫ ДЛЯ МАГИСТРАТУРЫ (Tuition Deferral)\nA+: до €6 000 в год. A, A−, B+: до €4 000 в год. B и ниже: до €2 000 в год.\nОтсроченную сумму выплачивают после выпуска как процент от дохода, когда он достигнет установленного минимума.\nПример: с GPA A+ после стипендии остаётся €12 850 в год, а с отсрочкой сейчас нужно платить €6 850 в год.\n\nИНЖЕНЕРИЯ (на английском)\nБакалавриат: Electrical and Computer Engineering, Robotics and Intelligent Systems, Industrial Engineering and Management.\nМагистратура: Advanced Materials, Computer Science and Engineering.\n\nСРОКИ И MBA\nБакалавриат 3 года. MBA 1 год или 2 года.\n\nПОДГОТОВИТЕЛЬНЫЕ ПРОГРАММЫ\nInternational Foundation Year (английский от B1) и English Foundation Year (от A2): 1 год, €13 000, после успешного окончания гарантировано зачисление в Constructor University. Также есть Gateway Year и Pre-Bachelor Semester (€6 000).\n\nДЕДЛАЙНЫ НА ОСЕНЬ 2027\nEarly Action: до 1 февраля 2027. Далее приём идёт до 31 июля 2027, но студентам, которым нужна виза, лучше подаваться раньше.",
+      "founded": 2001,
+      "students": "≈2 200",
+      "site": "constructor.university"
+    },
+    "CU · Экономика": {
+      "about": "Частный англоязычный университет в Бремене, №1 среди частных вузов Германии. На кампусе 4 жилых колледжа, более 2 200 студентов из 120+ стран и 36 вузов-партнёров для обмена в 5-м семестре. В рейтинге THE 2027 вуз занимает 376–400 место в мире. Здесь собраны программы направления «Экономика», обучение на английском. Остальные программы есть в основной карточке вуза.\n\nСТОИМОСТЬ\nБакалавриат: €23 850 в год. Проживание на кампусе: от €3 780 за 9 месяцев. Питание: €5 250 в год. Разовый регистрационный сбор для граждан не из ЕС: €940.\n\nСТИПЕНДИИ НА БАКАЛАВРИАТ\nАкадемическая стипендия до €11 000 в год по среднему баллу аттестата. Отдельная заявка не нужна, сумму сообщают сразу после зачисления.\n\nЭКОНОМИКА (на английском)\nБакалавриат: Global Economics and Management.\n\nПОДГОТОВИТЕЛЬНЫЕ ПРОГРАММЫ\nInternational Foundation Year (английский от B1) и English Foundation Year (от A2): 1 год, €13 000, после успешного окончания гарантировано зачисление в Constructor University. Также есть Gateway Year и Pre-Bachelor Semester (€6 000).\n\nДЕДЛАЙНЫ НА ОСЕНЬ 2027\nEarly Action: до 1 февраля 2027. Далее приём идёт до 31 июля 2027, но студентам, которым нужна виза, лучше подаваться раньше.",
       "founded": 2001,
       "students": "≈2 200",
       "site": "constructor.university"
