@@ -1,9 +1,114 @@
 /* ============================================================
    PUBLISHED CONTENT — published from admin.html
-   15.12.2026, 13:51:27
+   22.12.2026, 13:18:57
    ============================================================ */
 window.EA_CONTENT_PUBLISHED = {
   "unis": [
+    {
+      "name": "Metropolitan College of New York",
+      "short": "MCNY",
+      "loc": "Нью-Йорк",
+      "country": "США",
+      "price": 21634,
+      "discount": 5000,
+      "type": "Частный",
+      "field": "Бизнес",
+      "levels": "Бакалавр · Магистр",
+      "elite": true,
+      "meritBased": true,
+      "intake": "Осень / Весна / Лето",
+      "engTests": "IELTS 5.5 · TOEFL 75 (новая шкала — 4.5) · Duolingo 105 · PTE 50",
+      "exams": "без экзаменов",
+      "gpaMin": "2.5",
+      "qs": null,
+      "flag": "🇺🇸"
+    },
+    {
+      "name": "Avila University",
+      "short": "Avila",
+      "loc": "Канзас-Сити",
+      "country": "США",
+      "price": 41540,
+      "discount": 25815,
+      "type": "Частный",
+      "field": "Бизнес",
+      "levels": "Бакалавр · Магистр",
+      "elite": true,
+      "meritBased": true,
+      "intake": "Осень / Весна",
+      "engTests": "IELTS 5.0 · TOEFL 61 · Duolingo 90 · PTE 50",
+      "gpaMin": "2.5",
+      "qs": null,
+      "flag": "🇺🇸"
+    },
+    {
+      "name": "Concordia University Chicago",
+      "short": "CUChicago",
+      "loc": "Ривер-Форест (Чикаго)",
+      "country": "США",
+      "price": 38840,
+      "type": "Частный",
+      "field": "Педагогика",
+      "levels": "Бакалавр · Магистр · Докторантура",
+      "elite": true,
+      "meritBased": true,
+      "engTests": "IELTS 6.0 · TOEFL 72 · Duolingo 95",
+      "qs": null,
+      "flag": "🇺🇸"
+    },
+    {
+      "name": "LIM College",
+      "short": "LIM",
+      "loc": "Нью-Йорк",
+      "country": "США",
+      "price": 33787,
+      "discount": 14000,
+      "type": "Частный",
+      "field": "Бизнес",
+      "levels": "Бакалавр · Магистр",
+      "elite": true,
+      "meritBased": true,
+      "intake": "Осень / Весна",
+      "engTests": "IELTS 5.5 · TOEFL 65 · Duolingo 90 · PTE 46",
+      "exams": "без экзаменов",
+      "qs": null,
+      "flag": "🇺🇸"
+    },
+    {
+      "name": "Herzing University",
+      "short": "Herzing",
+      "loc": "Атланта",
+      "country": "США",
+      "price": 20600,
+      "type": "Частный",
+      "field": "IT",
+      "levels": "Бакалавр · Магистр",
+      "elite": true,
+      "meritBased": true,
+      "intake": "Январь (ближайший старт)",
+      "engTests": "IELTS 5.5 · TOEFL 61 · Duolingo 95 · PTE 44",
+      "exams": "вступительный тест (можно освободиться)",
+      "qs": null,
+      "flag": "🇺🇸"
+    },
+    {
+      "name": "Rensselaer Polytechnic Institute",
+      "short": "RPI",
+      "loc": "Трой",
+      "country": "США",
+      "qs": 581,
+      "price": 66300,
+      "discount": 20000,
+      "type": "Частный",
+      "field": "Инженерия",
+      "levels": "Бакалавр · Магистр · Докторантура",
+      "elite": true,
+      "meritBased": true,
+      "intake": "Осень",
+      "engTests": "IELTS 6.5 · TOEFL 88 · Duolingo 115 · PTE 59",
+      "exams": "без экзаменов (SAT/ACT по желанию)",
+      "flag": "🇺🇸"
+    },
     {
       "name": "Politecnico di Milano",
       "short": "PoliMi",
@@ -2706,11 +2811,15 @@ window.EA_CONTENT_PUBLISHED = {
       "short": "CU",
       "loc": "Бремен",
       "country": "Германия",
-      "price": 20000,
+      "price": 25500,
+      "discount": 11800,
       "type": "Частный",
       "field": "IT",
       "levels": "Foundation · Бакалавр · Магистр · PhD",
       "meritBased": true,
+      "intake": "Осень",
+      "engTests": "IELTS 6.5 · TOEFL 90 · Duolingo 110",
+      "exams": "SAT / ACT, если аттестат не даёт прямого допуска в вузы Германии",
       "qs": null,
       "flag": "🇩🇪"
     },
@@ -2872,6 +2981,42 @@ window.EA_CONTENT_PUBLISHED = {
     }
   ],
   "uniDetails": {
+    "MCNY": {
+      "about": "Небольшой частный колледж в Нью-Йорке (с 1964 года) со студентами из 40+ стран. Бизнес, госуправление, здравоохранение и IT; одна из самых доступных цен в Нью-Йорке. Иностранцам — стипендии до $5 000, старты три раза в год.",
+      "founded": 1964,
+      "students": "≈1 100",
+      "site": "mcny.edu"
+    },
+    "Avila": {
+      "about": "Католический университет в Канзас-Сити (с 1916 года), почти половина студентов — иностранцы из 45 стран. Бизнес, IT, кибербезопасность, психология. Иностранцам — стипендия $25 815 в год, итоговая цена обучения ≈$15 700 в год.",
+      "founded": 1916,
+      "students": "≈3 600",
+      "site": "avila.edu"
+    },
+    "CUChicago": {
+      "about": "Лютеранский университет (с 1864 года) в Ривер-Форесте, в 16 км от центра Чикаго. Известен педагогическими программами, также бизнес, психология и спорт; бакалавриат, магистратура и докторантура.",
+      "founded": 1864,
+      "students": "≈5 000",
+      "site": "cuchicago.edu"
+    },
+    "LIM": {
+      "about": "Колледж бизнеса моды и lifestyle в самом центре Манхэттена (с 1939 года): фэшн-маркетинг, мерчендайзинг, менеджмент и цепочки поставок. Все иностранцы автоматически рассматриваются на merit-стипендию до $14 000 в год (бакалавриат).",
+      "founded": 1939,
+      "students": "≈1 400",
+      "site": "limcollege.edu"
+    },
+    "Herzing": {
+      "about": "Частный некоммерческий университет (с 1965 года) с 13 кампусами по США. Иностранцы на визе F-1 учатся в Атланте: бакалавриат по бизнесу, IT и кибербезопасности, а также MBA. Обучение $515 за кредит; иностранцам — стипендия $5 000 за семестр.",
+      "founded": 1965,
+      "students": "≈10 000",
+      "site": "herzing.edu"
+    },
+    "RPI": {
+      "about": "Старейший технологический университет англоязычного мира (основан в 1824 году) в городе Трой, штат Нью-Йорк. Сильные инженерные, IT и естественно-научные программы, в рейтинге QS. Для иностранцев — merit-стипендии до $20 000 в год.",
+      "founded": 1824,
+      "students": "≈7 000",
+      "site": "rpi.edu"
+    },
     "PoliMi": {
       "about": "Крупнейший технический университет Италии и её главная инженерно-архитектурная школа. Стабильно входит в мировой топ-20 по дизайну, архитектуре и инженерии.",
       "founded": 1863,
@@ -4005,9 +4150,9 @@ window.EA_CONTENT_PUBLISHED = {
       "site": "gisma.com"
     },
     "CU": {
-      "about": "Частный англоязычный университет в Бремене — №1 среди частных вузов Германии. Все 18 программ ведутся на английском; кампус с 4 жилыми колледжами и студентами из 120+ стран. Стипендии до 70% стоимости обучения.",
+      "about": "Частный англоязычный университет в Бремене, №1 среди частных вузов Германии. Все программы ведутся на английском. На кампусе 4 жилых колледжа, более 2 200 студентов из 120+ стран и 36 вузов-партнёров для обмена в 5-м семестре. В рейтинге THE 2027 вуз занимает 376–400 место в мире.\n\nБАКАЛАВРИАТ (3 года)\nIT и инженерия: Computer Science, Computer Science (Cybersecurity), Artificial Intelligence, Software, Data and Technology, Computer and Information Technology, Electrical and Computer Engineering, Robotics and Intelligent Systems, Applied Computer Science (онлайн).\nЕстественные науки: Biochemistry and Cell Biology, Chemistry and Biotechnology, Medicinal Chemistry and Chemical Biology, Earth Sciences and Sustainability, Mathematics, Modeling and Data Analytics, Physics and Data Science.\nБизнес и социальные науки: International Business Administration, Global Economics and Management, Industrial Engineering and Management, Management, Decisions and Data Analytics, Management Information Systems, Integrated Social and Cognitive Psychology, International Relations: Politics and History.\n\nМАГИСТРАТУРА И MBA\nComputer Science and Software Engineering, Computer Science and Engineering, Advanced Software Technology, Data Engineering, Data Science for Society and Business, Supply Chain Management, Advanced Materials, Quantitative Life Science, Quantum Science and Information, MBA (1 год или 2 года).\n\nПОДГОТОВИТЕЛЬНЫЕ ПРОГРАММЫ\nInternational Foundation Year (английский от B1) и English Foundation Year (от A2): 1 год, €13 000, после успешного окончания гарантировано зачисление в Constructor University. Также есть Gateway Year и Pre-Bachelor Semester (€6 000).\n\nСТОИМОСТЬ\nБакалавриат и магистратура: €23 850 в год. Проживание на кампусе: от €3 780 за 9 месяцев. Питание: €5 250 в год. Разовый регистрационный сбор для граждан не из ЕС: €940.\n\nСТИПЕНДИИ НА БАКАЛАВРИАТ\nАкадемическая стипендия до €11 000 в год по среднему баллу аттестата. Отдельная заявка не нужна, сумму сообщают сразу после зачисления.\n\nСТИПЕНДИИ НА МАГИСТРАТУРУ (на весь срок обучения, по GPA бакалавриата)\nA+ (от 95%): €11 000 в год\nA (от 90%): €9 000 в год\nA−, B+, B (от 75%): €7 000 в год\nB−, C+ (от 65%): €5 000 в год\n\nОТСРОЧКА ОПЛАТЫ ДЛЯ МАГИСТРАТУРЫ (Tuition Deferral)\nA+: до €6 000 в год. A, A−, B+: до €4 000 в год. B и ниже: до €2 000 в год.\nОтсроченную сумму выплачивают после выпуска как процент от дохода, когда он достигнет установленного минимума.\nПример: с GPA A+ после стипендии остаётся €12 850 в год, а с отсрочкой сейчас нужно платить €6 850 в год.\n\nДЕДЛАЙНЫ НА ОСЕНЬ 2027\nEarly Action: до 1 февраля 2027. Далее приём идёт до 31 июля 2027, но студентам, которым нужна виза, лучше подаваться раньше.",
       "founded": 2001,
-      "students": "≈2 000",
+      "students": "≈2 200",
       "site": "constructor.university"
     },
     "Vistula": {
